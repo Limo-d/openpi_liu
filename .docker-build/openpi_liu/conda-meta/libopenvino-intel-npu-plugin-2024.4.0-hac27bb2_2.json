@@ -1,0 +1,46 @@
+{
+  "name": "libopenvino-intel-npu-plugin",
+  "version": "2024.4.0",
+  "build": "hac27bb2_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libopenvino-intel-npu-plugin-2024.4.0-hac27bb2_2.conda",
+  "md5": "724719ce97feb6f310f88ae8dbb40afd",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-npu-plugin-2024.4.0-hac27bb2_2.conda",
+  "sha256": "a07bdb55c3214cd5b27736ee6d06abe55782ddf1cfaeb9fffee96179bf12390b",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=13",
+    "libopenvino 2024.4.0 hac27bb2_2",
+    "libstdcxx >=13",
+    "pugixml >=1.14,<1.15.0a0",
+    "tbb >=2021.13.0"
+  ],
+  "constrains": [],
+  "license": "",
+  "timestamp": 1729594804000,
+  "size": 799335,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-intel-npu-plugin-2024.4.0-hac27bb2_2.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-intel-npu-plugin-2024.4.0-hac27bb2_2",
+  "files": [
+    "lib/openvino-2024.4.0/libopenvino_intel_npu_plugin.so"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/openvino-2024.4.0/libopenvino_intel_npu_plugin.so",
+        "path_type": "hardlink",
+        "sha256": "33557f79bc6be887101df81af66901367a98674ab2cfcebc3e11d506f53e6e95",
+        "size_in_bytes": 2620936,
+        "sha256_in_prefix": "33557f79bc6be887101df81af66901367a98674ab2cfcebc3e11d506f53e6e95"
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-intel-npu-plugin-2024.4.0-hac27bb2_2",
+    "type": 1
+  }
+}

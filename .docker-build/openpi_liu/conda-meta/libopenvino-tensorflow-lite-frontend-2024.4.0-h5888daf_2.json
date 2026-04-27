@@ -1,0 +1,51 @@
+{
+  "name": "libopenvino-tensorflow-lite-frontend",
+  "version": "2024.4.0",
+  "build": "h5888daf_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libopenvino-tensorflow-lite-frontend-2024.4.0-h5888daf_2.conda",
+  "md5": "d48c774c40ea2047adbff043e9076e7a",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libopenvino-tensorflow-lite-frontend-2024.4.0-h5888daf_2.conda",
+  "sha256": "a8f26058cf57159492c63fb0622ea2858763ea22338c507ff40a6e9bb792295e",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=13",
+    "libopenvino 2024.4.0 hac27bb2_2",
+    "libstdcxx >=13"
+  ],
+  "constrains": [],
+  "license": "",
+  "timestamp": 1729594879000,
+  "size": 466563,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-tensorflow-lite-frontend-2024.4.0-h5888daf_2.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-tensorflow-lite-frontend-2024.4.0-h5888daf_2",
+  "files": [
+    "lib/libopenvino_tensorflow_lite_frontend.so.2024.4.0",
+    "lib/libopenvino_tensorflow_lite_frontend.so.2440"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libopenvino_tensorflow_lite_frontend.so.2024.4.0",
+        "path_type": "hardlink",
+        "sha256": "f6e1c217c2ab7dae76f84ec25e63a735178482dcf8d6bcd5a1bdac6a8b7a43c8",
+        "size_in_bytes": 1571088,
+        "sha256_in_prefix": "f6e1c217c2ab7dae76f84ec25e63a735178482dcf8d6bcd5a1bdac6a8b7a43c8"
+      },
+      {
+        "_path": "lib/libopenvino_tensorflow_lite_frontend.so.2440",
+        "path_type": "softlink",
+        "sha256": "f6e1c217c2ab7dae76f84ec25e63a735178482dcf8d6bcd5a1bdac6a8b7a43c8",
+        "size_in_bytes": 1571088
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-tensorflow-lite-frontend-2024.4.0-h5888daf_2",
+    "type": 1
+  }
+}

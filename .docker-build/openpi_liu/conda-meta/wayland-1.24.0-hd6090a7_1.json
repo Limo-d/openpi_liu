@@ -1,0 +1,323 @@
+{
+  "name": "wayland",
+  "version": "1.24.0",
+  "build": "hd6090a7_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "wayland-1.24.0-hd6090a7_1.conda",
+  "md5": "035da2e4f5770f036ff704fa17aace24",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/wayland-1.24.0-hd6090a7_1.conda",
+  "sha256": "3aa04ae8e9521d9b56b562376d944c3e52b69f9d2a0667f77b8953464822e125",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libexpat >=2.7.1,<3.0a0",
+    "libffi >=3.5.2,<3.6.0a0",
+    "libgcc >=14",
+    "libstdcxx >=14"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1761174273000,
+  "size": 329779,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/wayland-1.24.0-hd6090a7_1.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/wayland-1.24.0-hd6090a7_1",
+  "files": [
+    "bin/wayland-scanner",
+    "include/wayland-client-core.h",
+    "include/wayland-client-protocol.h",
+    "include/wayland-client.h",
+    "include/wayland-cursor.h",
+    "include/wayland-egl-backend.h",
+    "include/wayland-egl-core.h",
+    "include/wayland-egl.h",
+    "include/wayland-server-core.h",
+    "include/wayland-server-protocol.h",
+    "include/wayland-server.h",
+    "include/wayland-util.h",
+    "include/wayland-version.h",
+    "lib/libwayland-client.so",
+    "lib/libwayland-client.so.0",
+    "lib/libwayland-client.so.0.24.0",
+    "lib/libwayland-cursor.so",
+    "lib/libwayland-cursor.so.0",
+    "lib/libwayland-cursor.so.0.24.0",
+    "lib/libwayland-egl.so",
+    "lib/libwayland-egl.so.1",
+    "lib/libwayland-egl.so.1.24.0",
+    "lib/libwayland-server.so",
+    "lib/libwayland-server.so.0",
+    "lib/libwayland-server.so.0.24.0",
+    "lib/pkgconfig/wayland-client.pc",
+    "lib/pkgconfig/wayland-cursor.pc",
+    "lib/pkgconfig/wayland-egl-backend.pc",
+    "lib/pkgconfig/wayland-egl.pc",
+    "lib/pkgconfig/wayland-scanner.pc",
+    "lib/pkgconfig/wayland-server.pc",
+    "share/aclocal/wayland-scanner.m4",
+    "share/wayland/wayland-scanner.mk",
+    "share/wayland/wayland.dtd",
+    "share/wayland/wayland.xml"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/wayland-scanner",
+        "path_type": "hardlink",
+        "sha256": "7807bad24340841ba59c3b3911a0ae564cff30b6d87d6c5a80f99b5131784f41",
+        "size_in_bytes": 156096,
+        "sha256_in_prefix": "7807bad24340841ba59c3b3911a0ae564cff30b6d87d6c5a80f99b5131784f41"
+      },
+      {
+        "_path": "include/wayland-client-core.h",
+        "path_type": "hardlink",
+        "sha256": "f744b2c9191bffe7580b7b3894d24f513f52e5dbc586404c4ea8b0f70952dfcd",
+        "size_in_bytes": 10053,
+        "sha256_in_prefix": "f744b2c9191bffe7580b7b3894d24f513f52e5dbc586404c4ea8b0f70952dfcd"
+      },
+      {
+        "_path": "include/wayland-client-protocol.h",
+        "path_type": "hardlink",
+        "sha256": "3643fd6aca2f52abcb92a125a0f659c3697268435608a7d3a54e0b614e150f83",
+        "size_in_bytes": 214001,
+        "sha256_in_prefix": "3643fd6aca2f52abcb92a125a0f659c3697268435608a7d3a54e0b614e150f83"
+      },
+      {
+        "_path": "include/wayland-client.h",
+        "path_type": "hardlink",
+        "sha256": "e9dd1fb014aa6ad848cb7d241cc223b1a70fc0b17fed5997262024e4c05532f7",
+        "size_in_bytes": 1573,
+        "sha256_in_prefix": "e9dd1fb014aa6ad848cb7d241cc223b1a70fc0b17fed5997262024e4c05532f7"
+      },
+      {
+        "_path": "include/wayland-cursor.h",
+        "path_type": "hardlink",
+        "sha256": "0d9db66fab24f906e72b3640132ba0d90ca6a6b8c39e7bf2b9cfdc25cc15df38",
+        "size_in_bytes": 2656,
+        "sha256_in_prefix": "0d9db66fab24f906e72b3640132ba0d90ca6a6b8c39e7bf2b9cfdc25cc15df38"
+      },
+      {
+        "_path": "include/wayland-egl-backend.h",
+        "path_type": "hardlink",
+        "sha256": "67c2d417bed6020ce80ddc1c0e76eaf8f1f0e13b2103e9549188034324104824",
+        "size_in_bytes": 1877,
+        "sha256_in_prefix": "67c2d417bed6020ce80ddc1c0e76eaf8f1f0e13b2103e9549188034324104824"
+      },
+      {
+        "_path": "include/wayland-egl-core.h",
+        "path_type": "hardlink",
+        "sha256": "07cd540e327a028066da1dc79dc25126641509857a4478560471540cf1b35c42",
+        "size_in_bytes": 1788,
+        "sha256_in_prefix": "07cd540e327a028066da1dc79dc25126641509857a4478560471540cf1b35c42"
+      },
+      {
+        "_path": "include/wayland-egl.h",
+        "path_type": "hardlink",
+        "sha256": "e33be2aa8a700a508d175106c12ea5713faf1c9d9f189d6f8af951849a504abd",
+        "size_in_bytes": 1313,
+        "sha256_in_prefix": "e33be2aa8a700a508d175106c12ea5713faf1c9d9f189d6f8af951849a504abd"
+      },
+      {
+        "_path": "include/wayland-server-core.h",
+        "path_type": "hardlink",
+        "sha256": "cf300f812c0ea603927b78417755e6054ab7510252cc399a491e65884420bfcf",
+        "size_in_bytes": 20318,
+        "sha256_in_prefix": "cf300f812c0ea603927b78417755e6054ab7510252cc399a491e65884420bfcf"
+      },
+      {
+        "_path": "include/wayland-server-protocol.h",
+        "path_type": "hardlink",
+        "sha256": "6afff17c06d444dfaa63b8dba1046c5ea92285980463c74fa1c531c840397d74",
+        "size_in_bytes": 182800,
+        "sha256_in_prefix": "6afff17c06d444dfaa63b8dba1046c5ea92285980463c74fa1c531c840397d74"
+      },
+      {
+        "_path": "include/wayland-server.h",
+        "path_type": "hardlink",
+        "sha256": "b57f978e9c28c3f73f92362cc9b741d0b8f00824fb0afe66eaaac47f979cda28",
+        "size_in_bytes": 3237,
+        "sha256_in_prefix": "b57f978e9c28c3f73f92362cc9b741d0b8f00824fb0afe66eaaac47f979cda28"
+      },
+      {
+        "_path": "include/wayland-util.h",
+        "path_type": "hardlink",
+        "sha256": "f336a00a03fcf442a59dc9e5fcce3fc94b2cbfcbcf0befba018be3657b7ea381",
+        "size_in_bytes": 24520,
+        "sha256_in_prefix": "f336a00a03fcf442a59dc9e5fcce3fc94b2cbfcbcf0befba018be3657b7ea381"
+      },
+      {
+        "_path": "include/wayland-version.h",
+        "path_type": "hardlink",
+        "sha256": "9ba722d91f4ae3f2820757785f66247868571bc7014f7a679a22f729daaac79f",
+        "size_in_bytes": 1354,
+        "sha256_in_prefix": "9ba722d91f4ae3f2820757785f66247868571bc7014f7a679a22f729daaac79f"
+      },
+      {
+        "_path": "lib/libwayland-client.so",
+        "path_type": "softlink",
+        "sha256": "649a13051c71788ee4fcb562781572fa369e4344005a149ae3f4aa317be37f08",
+        "size_in_bytes": 225904
+      },
+      {
+        "_path": "lib/libwayland-client.so.0",
+        "path_type": "softlink",
+        "sha256": "649a13051c71788ee4fcb562781572fa369e4344005a149ae3f4aa317be37f08",
+        "size_in_bytes": 225904
+      },
+      {
+        "_path": "lib/libwayland-client.so.0.24.0",
+        "path_type": "hardlink",
+        "sha256": "649a13051c71788ee4fcb562781572fa369e4344005a149ae3f4aa317be37f08",
+        "size_in_bytes": 225904,
+        "sha256_in_prefix": "649a13051c71788ee4fcb562781572fa369e4344005a149ae3f4aa317be37f08"
+      },
+      {
+        "_path": "lib/libwayland-cursor.so",
+        "path_type": "softlink",
+        "sha256": "1e6a0e888fb9fa531914ef64677b0552e08245bad06662e507855bf865e02afb",
+        "size_in_bytes": 83024
+      },
+      {
+        "_path": "lib/libwayland-cursor.so.0",
+        "path_type": "softlink",
+        "sha256": "1e6a0e888fb9fa531914ef64677b0552e08245bad06662e507855bf865e02afb",
+        "size_in_bytes": 83024
+      },
+      {
+        "_path": "lib/libwayland-cursor.so.0.24.0",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/wayland_1761174158181/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "1e6a0e888fb9fa531914ef64677b0552e08245bad06662e507855bf865e02afb",
+        "size_in_bytes": 83024,
+        "sha256_in_prefix": "fb5e19fa89d599fb8f11bd2c42126eeff16d65b7a436913e8476903f0871c4e3"
+      },
+      {
+        "_path": "lib/libwayland-egl.so",
+        "path_type": "softlink",
+        "sha256": "9ddd3b373c1823110f21ea03b1af3a7573b770628256ddb191343a6afc210276",
+        "size_in_bytes": 18912
+      },
+      {
+        "_path": "lib/libwayland-egl.so.1",
+        "path_type": "softlink",
+        "sha256": "9ddd3b373c1823110f21ea03b1af3a7573b770628256ddb191343a6afc210276",
+        "size_in_bytes": 18912
+      },
+      {
+        "_path": "lib/libwayland-egl.so.1.24.0",
+        "path_type": "hardlink",
+        "sha256": "9ddd3b373c1823110f21ea03b1af3a7573b770628256ddb191343a6afc210276",
+        "size_in_bytes": 18912,
+        "sha256_in_prefix": "9ddd3b373c1823110f21ea03b1af3a7573b770628256ddb191343a6afc210276"
+      },
+      {
+        "_path": "lib/libwayland-server.so",
+        "path_type": "softlink",
+        "sha256": "af26b3d6e06f7098ded92806e6fa7ff3f639fbd8d6688fd3743e6f5d8998cb95",
+        "size_in_bytes": 308000
+      },
+      {
+        "_path": "lib/libwayland-server.so.0",
+        "path_type": "softlink",
+        "sha256": "af26b3d6e06f7098ded92806e6fa7ff3f639fbd8d6688fd3743e6f5d8998cb95",
+        "size_in_bytes": 308000
+      },
+      {
+        "_path": "lib/libwayland-server.so.0.24.0",
+        "path_type": "hardlink",
+        "sha256": "af26b3d6e06f7098ded92806e6fa7ff3f639fbd8d6688fd3743e6f5d8998cb95",
+        "size_in_bytes": 308000,
+        "sha256_in_prefix": "af26b3d6e06f7098ded92806e6fa7ff3f639fbd8d6688fd3743e6f5d8998cb95"
+      },
+      {
+        "_path": "lib/pkgconfig/wayland-client.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/wayland_1761174158181/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "d9654bedc4f19f8c1c5a886be79c8b0c74a3b7d80e597a52d1eaeccd39281884",
+        "size_in_bytes": 587,
+        "sha256_in_prefix": "a7614505b05698bd9680cad030c10131c7d95e08e0176bd62bcce4567b83332f"
+      },
+      {
+        "_path": "lib/pkgconfig/wayland-cursor.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/wayland_1761174158181/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "778b4250be8cce3b22188bbfae691c69535f41373b3977f512d3ed4f14076074",
+        "size_in_bytes": 486,
+        "sha256_in_prefix": "aaaed25bd4d8f25026f8808cd4f690f6f7624e41d1a3efcdbc41c453a4942993"
+      },
+      {
+        "_path": "lib/pkgconfig/wayland-egl-backend.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/wayland_1761174158181/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "e58351bb5a11920aa0ffdc9f4a20a515597893f8ed13e689ff8a6f30510a0a7b",
+        "size_in_bytes": 397,
+        "sha256_in_prefix": "b90fe11159c574b2b77f3890c53cf50d9ef14f889413ab0039458a1c7d55b0a5"
+      },
+      {
+        "_path": "lib/pkgconfig/wayland-egl.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/wayland_1761174158181/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "8588fb9f7bf4cd34f1a1790fdf368af2fa191bd470b0ee64dd911b9d5b6b958c",
+        "size_in_bytes": 471,
+        "sha256_in_prefix": "b7b739d84e538ac45334993d58865352bf9478cec7dbf2cdb91c52cb84c7ab0b"
+      },
+      {
+        "_path": "lib/pkgconfig/wayland-scanner.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/wayland_1761174158181/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "07b7146c032a21edc444e056c9d6fc552eb986902432e7ee8e2263a1a50a6bea",
+        "size_in_bytes": 526,
+        "sha256_in_prefix": "4fd9fe13e1cb3c3c0b81b2fd0682d258b163085942a1dc392ee48dd36e9729a2"
+      },
+      {
+        "_path": "lib/pkgconfig/wayland-server.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/wayland_1761174158181/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "88d6ae1fae8b4b69edfb8828c09a17d575ecd18f916c466e290cc961c6dfe947",
+        "size_in_bytes": 610,
+        "sha256_in_prefix": "99a9ed4c4103f6869d90bc8b03532a936bdf8e62c3f6363195d931346e75dec1"
+      },
+      {
+        "_path": "share/aclocal/wayland-scanner.m4",
+        "path_type": "hardlink",
+        "sha256": "1a0192ac52e80cac23137e15cafdb44000f0c983e67c2d84d0d60205f72c744a",
+        "size_in_bytes": 428,
+        "sha256_in_prefix": "1a0192ac52e80cac23137e15cafdb44000f0c983e67c2d84d0d60205f72c744a"
+      },
+      {
+        "_path": "share/wayland/wayland-scanner.mk",
+        "path_type": "hardlink",
+        "sha256": "283a9e4474c544bcb20995d64dd0379f941812d1001bfa424c23577c479d6167",
+        "size_in_bytes": 292,
+        "sha256_in_prefix": "283a9e4474c544bcb20995d64dd0379f941812d1001bfa424c23577c479d6167"
+      },
+      {
+        "_path": "share/wayland/wayland.dtd",
+        "path_type": "hardlink",
+        "sha256": "c19ff76e9340299524719ba49105ad83688427c9e830f4e05706e696cf23e39b",
+        "size_in_bytes": 1460,
+        "sha256_in_prefix": "c19ff76e9340299524719ba49105ad83688427c9e830f4e05706e696cf23e39b"
+      },
+      {
+        "_path": "share/wayland/wayland.xml",
+        "path_type": "hardlink",
+        "sha256": "60abb5864546288a660f3d8af0c838fc87c85bb386582da23e52cb8476e9adbf",
+        "size_in_bytes": 151930,
+        "sha256_in_prefix": "60abb5864546288a660f3d8af0c838fc87c85bb386582da23e52cb8476e9adbf"
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/wayland-1.24.0-hd6090a7_1",
+    "type": 1
+  }
+}

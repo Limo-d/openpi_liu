@@ -5,9 +5,12 @@ will compute the mean and standard deviation of the data in the dataset and save
 to the config assets directory.
 """
 
+from pathlib import Path
+
 import numpy as np
 import tqdm
 import tyro
+from datasets import load_dataset
 
 import openpi.models.model as _model
 import openpi.shared.normalize as normalize
@@ -37,7 +40,6 @@ def create_torch_dataloader(
         [
             *data_config.repack_transforms.inputs,
             *data_config.data_transforms.inputs,
-            # Remove strings since they are not supported by JAX and are not needed to compute norm stats.
             RemoveStrings(),
         ],
     )
@@ -69,7 +71,6 @@ def create_rlds_dataloader(
         [
             *data_config.repack_transforms.inputs,
             *data_config.data_transforms.inputs,
-            # Remove strings since they are not supported by JAX and are not needed to compute norm stats.
             RemoveStrings(),
         ],
         is_batched=True,
@@ -77,20 +78,50 @@ def create_rlds_dataloader(
     if max_frames is not None and max_frames < len(dataset):
         num_batches = max_frames // batch_size
     else:
-        # NOTE: this length is currently hard-coded for DROID.
         num_batches = len(dataset) // batch_size
-    data_loader = _data_loader.RLDSDataLoader(
-        dataset,
-        num_batches=num_batches,
-    )
+    data_loader = _data_loader.RLDSDataLoader(dataset, num_batches=num_batches)
     return data_loader, num_batches
 
 
-def main(config_name: str, max_frames: int | None = None):
+def create_parquet_state_action_loader(repo_id: str, batch_size: int, max_frames: int | None = None):
+    root = Path(repo_id)
+    if not root.exists():
+        raise ValueError(f"state_action_only requires local repo_id path, got: {repo_id}")
+
+    parquet_files = sorted(str(p) for p in root.glob("data/chunk-*/*.parquet"))
+    if not parquet_files:
+        raise ValueError(f"No parquet files found under: {root}/data/chunk-*/episode_*.parquet")
+
+    ds = load_dataset("parquet", data_files=parquet_files, split="train")
+    state_col = "observation.state" if "observation.state" in ds.column_names else "state"
+    action_col = "action" if "action" in ds.column_names else "actions"
+    if state_col not in ds.column_names or action_col not in ds.column_names:
+        raise ValueError(f"columns={ds.column_names} missing state/action")
+
+    ds = ds.select_columns([state_col, action_col])
+    total_rows = len(ds) if max_frames is None else min(len(ds), max_frames)
+    num_batches = total_rows // batch_size
+
+    def _iter_batches():
+        for i in range(0, num_batches * batch_size, batch_size):
+            b = ds[i : i + batch_size]
+            yield {
+                "state": np.asarray(b[state_col], dtype=np.float32),
+                "actions": np.asarray(b[action_col], dtype=np.float32),
+            }
+
+    return _iter_batches(), num_batches
+
+
+def main(config_name: str, max_frames: int | None = None, state_action_only: bool = False):
     config = _config.get_config(config_name)
     data_config = config.data.create(config.assets_dirs, config.model)
 
-    if data_config.rlds_data_dir is not None:
+    if state_action_only:
+        if data_config.repo_id is None:
+            raise ValueError("Data config must have a repo_id")
+        data_loader, num_batches = create_parquet_state_action_loader(data_config.repo_id, config.batch_size, max_frames)
+    elif data_config.rlds_data_dir is not None:
         data_loader, num_batches = create_rlds_dataloader(
             data_config, config.model.action_horizon, config.batch_size, max_frames
         )
@@ -99,15 +130,12 @@ def main(config_name: str, max_frames: int | None = None):
             data_config, config.model.action_horizon, config.batch_size, config.model, config.num_workers, max_frames
         )
 
-    keys = ["state", "actions"]
-    stats = {key: normalize.RunningStats() for key in keys}
-
+    stats = {key: normalize.RunningStats() for key in ["state", "actions"]}
     for batch in tqdm.tqdm(data_loader, total=num_batches, desc="Computing stats"):
-        for key in keys:
-            stats[key].update(np.asarray(batch[key]))
+        stats["state"].update(np.asarray(batch["state"]))
+        stats["actions"].update(np.asarray(batch["actions"]))
 
     norm_stats = {key: stats.get_statistics() for key, stats in stats.items()}
-
     output_path = config.assets_dirs / data_config.repo_id
     print(f"Writing stats to: {output_path}")
     normalize.save(output_path, norm_stats)

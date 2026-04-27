@@ -1,0 +1,67 @@
+{
+  "name": "libopenvino",
+  "version": "2024.4.0",
+  "build": "hac27bb2_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libopenvino-2024.4.0-hac27bb2_2.conda",
+  "md5": "ba5ac0bb9ec5aec38dec37c230b12d64",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libopenvino-2024.4.0-hac27bb2_2.conda",
+  "sha256": "1f804b6238951d59b3a431c2e01bd831d44e015ea6835809775bb60b6978e3b3",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=13",
+    "libstdcxx >=13",
+    "pugixml >=1.14,<1.15.0a0",
+    "tbb >=2021.13.0"
+  ],
+  "constrains": [],
+  "license": "",
+  "timestamp": 1729594675000,
+  "size": 5362131,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-2024.4.0-hac27bb2_2.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-2024.4.0-hac27bb2_2",
+  "files": [
+    "lib/libopenvino.so.2024.4.0",
+    "lib/libopenvino.so.2440",
+    "lib/libopenvino_c.so.2024.4.0",
+    "lib/libopenvino_c.so.2440"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libopenvino.so.2024.4.0",
+        "path_type": "hardlink",
+        "sha256": "5f43b63f14882c1c8b8212538a481efa5899802f4835e7196b00f38276ffe6a8",
+        "size_in_bytes": 20360552,
+        "sha256_in_prefix": "5f43b63f14882c1c8b8212538a481efa5899802f4835e7196b00f38276ffe6a8"
+      },
+      {
+        "_path": "lib/libopenvino.so.2440",
+        "path_type": "softlink",
+        "sha256": "5f43b63f14882c1c8b8212538a481efa5899802f4835e7196b00f38276ffe6a8",
+        "size_in_bytes": 20360552
+      },
+      {
+        "_path": "lib/libopenvino_c.so.2024.4.0",
+        "path_type": "hardlink",
+        "sha256": "7810371c9db959b51aa6f98d79c9d194a92c5ffbcb745eb26f139f4817a9fb17",
+        "size_in_bytes": 346600,
+        "sha256_in_prefix": "7810371c9db959b51aa6f98d79c9d194a92c5ffbcb745eb26f139f4817a9fb17"
+      },
+      {
+        "_path": "lib/libopenvino_c.so.2440",
+        "path_type": "softlink",
+        "sha256": "7810371c9db959b51aa6f98d79c9d194a92c5ffbcb745eb26f139f4817a9fb17",
+        "size_in_bytes": 346600
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-2024.4.0-hac27bb2_2",
+    "type": 1
+  }
+}

@@ -7,11 +7,13 @@ import difflib
 import logging
 import pathlib
 from typing import Any, Literal, Protocol, TypeAlias
-
+from openpi.models import pi0_11
+import torch
 import etils.epath as epath
 import flax.nnx as nnx
 from typing_extensions import override
 import tyro
+import numpy as np
 
 import openpi.models.model as _model
 import openpi.models.pi0_config as pi0_config
@@ -20,6 +22,7 @@ import openpi.models.tokenizer as _tokenizer
 import openpi.policies.aloha_policy as aloha_policy
 import openpi.policies.droid_policy as droid_policy
 import openpi.policies.libero_policy as libero_policy
+import openpi.policies.own_policy as own_policy
 import openpi.shared.download as _download
 import openpi.shared.normalize as _normalize
 import openpi.training.droid_rlds_dataset as droid_rlds_dataset
@@ -28,11 +31,37 @@ import openpi.training.misc.roboarena_config as roboarena_config
 import openpi.training.optimizer as _optimizer
 import openpi.training.weight_loaders as weight_loaders
 import openpi.transforms as _transforms
-
 ModelType: TypeAlias = _model.ModelType
 # Work around a tyro issue with using nnx.filterlib.Filter directly.
 Filter: TypeAlias = nnx.filterlib.Filter
 
+
+class TensorToNumpy(_transforms.DataTransformFn):
+    """将 PyTorch Tensor 转换为 NumPy array"""
+    
+    def __call__(self, data: dict) -> dict:
+        def _to_numpy(x):
+            if isinstance(x, torch.Tensor):
+                return x.cpu().numpy()
+            elif isinstance(x, dict):
+                return {k: _to_numpy(v) for k, v in x.items()}
+            elif isinstance(x, (list, tuple)):
+                return type(x)(_to_numpy(item) for item in x)
+            return x
+        
+        return _to_numpy(data)
+    
+class InjectImageMask(_transforms.DataTransformFn):
+    """为图像添加 mask（表示哪些摄像头视角有效）"""
+    
+    def __call__(self, data: dict) -> dict:
+        if "image" in data and "image_mask" not in data:
+            # 为所有图像创建 True mask（表示都有效）
+            data["image_mask"] = {
+                key: np.ones((), dtype=bool)  # 标量 True
+                for key in data["image"].keys()
+            }
+        return data
 
 @dataclasses.dataclass(frozen=True)
 class AssetsConfig:
@@ -102,6 +131,105 @@ class GroupFactory(Protocol):
     def __call__(self, model_config: _model.BaseModelConfig) -> _transforms.Group:
         """Create a group."""
 
+
+
+
+@dataclasses.dataclass(frozen=True)
+class DataConfigFactory(abc.ABC):
+    # The LeRobot repo id.
+    repo_id: str | None = None
+    # Determines how the assets will be loaded.
+    assets: AssetsConfig = dataclasses.field(default_factory=AssetsConfig)
+    # Base config that will be updated by the factory.
+    base_config: tyro.conf.Suppress[DataConfig | None] = None
+
+    @abc.abstractmethod
+    def create(self, assets_dirs: pathlib.Path, model_config: _model.BaseModelConfig) -> DataConfig:
+        """Create a data config."""
+
+    def create_base_config(self, assets_dirs: pathlib.Path) -> DataConfig:
+        repo_id = self.repo_id if self.repo_id is not tyro.MISSING else None
+        asset_id = self.assets.asset_id or repo_id
+        base = self.base_config or DataConfig()
+        # Preserve pre-supplied norm_stats; only load if not provided
+        existing_stats = base.norm_stats
+        loaded_stats = None if existing_stats is not None else self._load_norm_stats(
+            epath.Path(self.assets.assets_dir or assets_dirs), asset_id
+        )
+        return dataclasses.replace(
+            base,
+            repo_id=repo_id,
+            asset_id=asset_id,
+            norm_stats=existing_stats if existing_stats is not None else loaded_stats,
+        )
+
+    def _load_norm_stats(self, assets_dir: epath.Path, asset_id: str | None) -> dict[str, _transforms.NormStats] | None:
+        if asset_id is None:
+            return None
+        try:
+            data_assets_dir = str(assets_dir / asset_id)
+            norm_stats = _normalize.load(_download.maybe_download(data_assets_dir))
+            logging.info(f"Loaded norm stats from {data_assets_dir}")
+            return norm_stats
+        except FileNotFoundError:
+            logging.info(f"Norm stats not found in {data_assets_dir}.")
+            # Fallback: try to read and convert stats from repo meta
+            # TODO: fix
+            converted = _groot_openpi_dataset._convert_stats_from_repo_meta(asset_id)
+            if converted is not None:
+                logging.info(f"Converted norm stats from repo meta for {asset_id}")
+                return converted
+        return None
+
+@dataclasses.dataclass(frozen=True)
+class LeRobotRobocasaDataConfig(DataConfigFactory):
+    """Config for training on Groot datasets."""
+    
+    repo_id: str | None = None
+    
+    data_dirs: Any | None = None
+    dataset_weights: list[float] | None = None
+    
+    action_dim: int | None = None
+    
+    @override
+    def create(self, assets_dirs: pathlib.Path, model_config: _model.BaseModelConfig) -> DataConfig:
+        repack_transform = _transforms.Group()
+
+        data_transforms = _transforms.Group(
+            inputs=[robocasa_policy.RobocasaInputs(action_dim=model_config.action_dim, model_type=model_config.model_type)],
+            outputs=[robocasa_policy.RobocasaOutputs()],
+        )
+
+        model_transforms = ModelTransformFactory()(model_config)
+
+        base = self.create_base_config(assets_dirs)
+
+        # Fallback: if norm_stats not found via assets/repo meta, combine from all data_dirs
+        fallback_norm_stats = None
+        if base.norm_stats is None and self.data_dirs and len(self.data_dirs) > 0:
+            if len(self.data_dirs) == 1:
+                d = self.data_dirs[0]
+                norm_stats = _groot_openpi_dataset._load_norm_stats_from_groot_dataset(d)
+                if norm_stats is not None:
+                    fallback_norm_stats = norm_stats
+                    logging.info(f"Loaded norm stats from local data dir: {d}")
+            else:
+                norm_stats = _groot_openpi_dataset._load_norm_stats_from_groot_mixture_dataset(self.data_dirs)
+                if norm_stats is not None:
+                    fallback_norm_stats = norm_stats
+                    logging.info(f"Loaded combined norm stats from {len(self.data_dirs)} data dirs")
+ 
+        return dataclasses.replace(
+            base,
+            repack_transforms=repack_transform,
+            data_transforms=data_transforms,
+            model_transforms=model_transforms,
+            action_dim=model_config.action_dim,
+            data_dirs=self.data_dirs,
+            dataset_weights=self.dataset_weights,
+            norm_stats=base.norm_stats or fallback_norm_stats,
+        )
 
 @dataclasses.dataclass(frozen=True)
 class ModelTransformFactory(GroupFactory):
@@ -272,6 +400,181 @@ class LeRobotAlohaDataConfig(DataConfigFactory):
         return dataclasses.replace(
             self.create_base_config(assets_dirs, model_config),
             repack_transforms=self.repack_transforms,
+            data_transforms=data_transforms,
+            model_transforms=model_transforms,
+            action_sequence_keys=self.action_sequence_keys,
+        )
+
+
+
+@dataclasses.dataclass(frozen=True)
+class LeRobotOwnDataConfig(DataConfigFactory):
+    """
+    Local LeRobot dataset config for AC1 drawer tasks.
+    """
+
+    # If true, convert joint actions to delta actions while keeping both grippers absolute.
+    use_delta_joint_actions: bool = False
+    # If provided, inject this prompt when dataset sample has no prompt.
+    default_prompt: str | None = "open the drawer"
+    # Which key(s) are used to read action sequences from LeRobot dataset.
+    action_sequence_keys: Sequence[str] = ("action",)
+
+    @override
+    def create(self, assets_dirs: pathlib.Path, model_config: _model.BaseModelConfig) -> DataConfig:
+        # AC1 dataset keys:
+        # - observation.images.camera_global / camera_left / camera_right
+        # - observation.state
+        # - action
+        repack_transform = _transforms.Group(
+            inputs=[
+                _transforms.RepackTransform(
+                    {
+                        "observation/image_global": "observation.images.camera_global",
+                        "observation/image_left": "observation.images.camera_left",
+                        "observation/image_right": "observation.images.camera_right",
+                        "observation/state": "observation.state",
+                        "actions": "action",
+                        "prompt": "prompt",
+                    }
+                )
+            ]
+        )
+
+        data_transforms = _transforms.Group(
+            inputs=[own_policy.LabInputs(model_type=model_config.model_type)],
+            outputs=[own_policy.LabOutputs(action_dim=14)],
+        )
+
+        if self.use_delta_joint_actions:
+            # Action layout: [left_arm(6), right_arm(6), left_gripper(1), right_gripper(1)].
+            delta_action_mask = _transforms.make_bool_mask(6, 6, -1, -1)
+            data_transforms = data_transforms.push(
+                inputs=[_transforms.DeltaActions(delta_action_mask)],
+                outputs=[_transforms.AbsoluteActions(delta_action_mask)],
+            )
+
+        model_transforms = ModelTransformFactory(default_prompt=self.default_prompt)(model_config)
+
+        return dataclasses.replace(
+            self.create_base_config(assets_dirs, model_config),
+            repack_transforms=repack_transform,
+            data_transforms=data_transforms,
+            model_transforms=model_transforms,
+            action_sequence_keys=self.action_sequence_keys,
+        )
+
+
+@dataclasses.dataclass(frozen=True)
+class LeRobotFrankaDualDataConfig(DataConfigFactory):
+    """
+    Local LeRobot dataset config for AC1 drawer tasks.
+    """
+
+    # If true, convert joint actions to delta actions while keeping both grippers absolute.
+    use_delta_joint_actions: bool = False
+    # If provided, inject this prompt when dataset sample has no prompt.
+    default_prompt: str | None = "open the drawer"
+    # Which key(s) are used to read action sequences from LeRobot dataset.
+    action_sequence_keys: Sequence[str] = ("action",)
+
+    @override
+    def create(self, assets_dirs: pathlib.Path, model_config: _model.BaseModelConfig) -> DataConfig:
+        # AC1 dataset keys:
+        # - observation.images.camera_global / camera_left / camera_right
+        # - observation.state
+        # - action
+        repack_transform = _transforms.Group(
+            inputs=[
+                _transforms.RepackTransform(
+                    {
+                        "observation/image_global": "observation.images.camera_global",
+                        "observation/image_left": "observation.images.camera_left",
+                        "observation/image_right": "observation.images.camera_right",
+                        "observation/state": "observation.state",
+                        "actions": "action",
+                        "prompt": "prompt",
+                    }
+                )
+            ]
+        )
+
+        data_transforms = _transforms.Group(
+            inputs=[own_policy.LabInputs(model_type=model_config.model_type)],
+            outputs=[own_policy.LabOutputs(action_dim=16)],
+        )
+
+        if self.use_delta_joint_actions:
+            # Action layout: [left_arm(6), right_arm(6), left_gripper(1), right_gripper(1)].
+            delta_action_mask = _transforms.make_bool_mask(7,7, -1, -1)
+            data_transforms = data_transforms.push(
+                inputs=[_transforms.DeltaActions(delta_action_mask)],
+                outputs=[_transforms.AbsoluteActions(delta_action_mask)],
+            )
+
+        model_transforms = ModelTransformFactory(default_prompt=self.default_prompt)(model_config)
+
+        return dataclasses.replace(
+            self.create_base_config(assets_dirs, model_config),
+            repack_transforms=repack_transform,
+            data_transforms=data_transforms,
+            model_transforms=model_transforms,
+            action_sequence_keys=self.action_sequence_keys,
+        )
+
+
+@dataclasses.dataclass(frozen=True)
+class LeRobotR1ProDataConfig(DataConfigFactory):
+    """
+    Local LeRobot dataset config for R1Pro tasks.
+    """
+
+    # If true, convert joint actions to delta actions while keeping both grippers absolute.
+    use_delta_joint_actions: bool = False
+    # If provided, inject this prompt when dataset sample has no prompt.
+    default_prompt: str | None = "perform the task"
+    # Which key(s) are used to read action sequences from LeRobot dataset.
+    action_sequence_keys: Sequence[str] = ("action",)
+
+    @override
+    def create(self, assets_dirs: pathlib.Path, model_config: _model.BaseModelConfig) -> DataConfig:
+        # R1Pro dataset keys:
+        # - observation.images.camera_global / camera_left / camera_right
+        # - observation.state
+        # - action
+        repack_transform = _transforms.Group(
+            inputs=[
+                _transforms.RepackTransform(
+                    {
+                        "observation/image_global": "observation.images.camera_global",
+                        "observation/image_left": "observation.images.camera_left",
+                        "observation/image_right": "observation.images.camera_right",
+                        "observation/state": "observation.state",
+                        "actions": "action",
+                        "prompt": "prompt",
+                    }
+                )
+            ]
+        )
+
+        data_transforms = _transforms.Group(
+            inputs=[own_policy.LabInputs(model_type=model_config.model_type)],
+            outputs=[own_policy.LabOutputs(action_dim=16)],
+        )
+
+        if self.use_delta_joint_actions:
+            # Action layout: [left_arm(7), right_arm(7), left_gripper(1), right_gripper(1)].
+            delta_action_mask = _transforms.make_bool_mask(7, 7, -1, -1)
+            data_transforms = data_transforms.push(
+                inputs=[_transforms.DeltaActions(delta_action_mask)],
+                outputs=[_transforms.AbsoluteActions(delta_action_mask)],
+            )
+
+        model_transforms = ModelTransformFactory(default_prompt=self.default_prompt)(model_config)
+
+        return dataclasses.replace(
+            self.create_base_config(assets_dirs, model_config),
+            repack_transforms=repack_transform,
             data_transforms=data_transforms,
             model_transforms=model_transforms,
             action_sequence_keys=self.action_sequence_keys,
@@ -514,6 +817,8 @@ class TrainConfig:
     log_interval: int = 100
     # How often (in steps) to save checkpoints.
     save_interval: int = 1000
+    # Maximum number of checkpoints to keep. Set to None to keep all saved checkpoints.
+    max_to_keep: int | None = None
     # If set, any existing checkpoints matching step % keep_period == 0 will not be deleted.
     keep_period: int | None = 5000
 
@@ -690,6 +995,94 @@ _CONFIGS = [
         # We have a convenience function in the model config that returns the default freeze filter
         # for the given model config for LoRA finetuning. Just make sure it matches the model config
         # you chose above.
+        freeze_filter=pi0_config.Pi0Config(
+            paligemma_variant="gemma_2b_lora", action_expert_variant="gemma_300m_lora"
+        ).get_freeze_filter(),
+        # Turn off EMA for LoRA finetuning.
+        ema_decay=None,
+    ),
+    TrainConfig(
+        name="pi0_lora_own",
+        # Example of loading a pi0 model for LoRA fine-tuning on an own LeRobot dataset.
+        model=pi0_config.Pi0Config(
+            action_horizon=50,
+            paligemma_variant="gemma_2b_lora",
+            action_expert_variant="gemma_300m_lora",
+        ),
+        data=LeRobotOwnDataConfig(
+            repo_id="/new_world/cockatiel/TeleIllusion/test_convert_output/wooden_cabinet_ac1_left_001_drawer_open",
+            base_config=DataConfig(prompt_from_task=True),
+            use_delta_joint_actions=False,
+        ),
+        weight_loader=weight_loaders.CheckpointWeightLoader("gs://openpi-assets/checkpoints/pi0_base/params"),
+        num_train_steps=20_000,
+        # The freeze filter defines which parameters should be frozen during training.
+        freeze_filter=pi0_config.Pi0Config(
+            paligemma_variant="gemma_2b_lora", action_expert_variant="gemma_300m_lora"
+        ).get_freeze_filter(),
+        # Turn off EMA for LoRA finetuning.
+        ema_decay=None,
+    ),
+    TrainConfig(
+        name="pi0_lora_franka_dual",
+        # Example of loading a pi0 model for LoRA fine-tuning on an own LeRobot dataset.
+        model=pi0_config.Pi0Config(
+            action_horizon=50,
+            paligemma_variant="gemma_2b_lora",
+            action_expert_variant="gemma_300m_lora",
+        ),
+        data=LeRobotFrankaDualDataConfig(
+            repo_id="/new_world/cockatiel/TeleIllusion/test_convert_output/window_done_002_place_103320_franka_dual_left_001_sliding_open",
+            base_config=DataConfig(prompt_from_task=True),
+            use_delta_joint_actions=False,
+        ),
+        weight_loader=weight_loaders.CheckpointWeightLoader("gs://openpi-assets/checkpoints/pi0_base/params"),
+        num_train_steps=20_000,
+        # The freeze filter defines which parameters should be frozen during training.
+        freeze_filter=pi0_config.Pi0Config(
+            paligemma_variant="gemma_2b_lora", action_expert_variant="gemma_300m_lora"
+        ).get_freeze_filter(),
+        # Turn off EMA for LoRA finetuning.
+        ema_decay=None,
+    ),
+    TrainConfig(
+        name="pi0_lora_r1_pro",
+        # Example of loading a pi0 model for LoRA fine-tuning on an R1Pro LeRobot dataset.
+        model=pi0_config.Pi0Config(
+            action_horizon=50,
+            paligemma_variant="gemma_2b_lora",
+            action_expert_variant="gemma_300m_lora",
+        ),
+        data=LeRobotR1ProDataConfig(
+            repo_id="/new_world/cockatiel/TeleIllusion/test_convert_output/multidrawer_afe1a599c9e80ad25cf6ecdfddccc1f4_r1pro_left_002_drawer_open",
+            base_config=DataConfig(prompt_from_task=True),
+            use_delta_joint_actions=False,
+        ),
+        weight_loader=weight_loaders.CheckpointWeightLoader("gs://openpi-assets/checkpoints/pi0_base/params"),
+        num_train_steps=20_000,
+        # The freeze filter defines which parameters should be frozen during training.
+        freeze_filter=pi0_config.Pi0Config(
+            paligemma_variant="gemma_2b_lora", action_expert_variant="gemma_300m_lora"
+        ).get_freeze_filter(),
+        # Turn off EMA for LoRA finetuning.
+        ema_decay=None,
+    ),
+    TrainConfig(
+        name="pi0_lora_rm_75",
+        # Example of loading a pi0 model for LoRA fine-tuning on an R1Pro LeRobot dataset.
+        model=pi0_config.Pi0Config(
+            action_horizon=50,
+            paligemma_variant="gemma_2b_lora",
+            action_expert_variant="gemma_300m_lora",
+        ),
+        data=LeRobotR1ProDataConfig(
+            repo_id="/new_world/cockatiel/TeleIllusion/test_convert_output/nightstand_3a36b36581b2fd6886b826c49ca18b06_rm75_left_001_drawer_open",
+            base_config=DataConfig(prompt_from_task=True),
+            use_delta_joint_actions=False,
+        ),
+        weight_loader=weight_loaders.CheckpointWeightLoader("gs://openpi-assets/checkpoints/pi0_base/params"),
+        num_train_steps=20_000,
+        # The freeze filter defines which parameters should be frozen during training.
         freeze_filter=pi0_config.Pi0Config(
             paligemma_variant="gemma_2b_lora", action_expert_variant="gemma_300m_lora"
         ).get_freeze_filter(),
@@ -919,6 +1312,19 @@ _CONFIGS = [
     #
     # ALOHA Sim configs. This config is used to demonstrate how to train on a simple simulated environment.
     #
+    TrainConfig(
+      name="pi05_ac1_local",
+      model=pi0_config.Pi0Config(pi05=True),
+      data=LeRobotOwnDataConfig(
+          repo_id="/new_world/cockatiel/TeleIllusion/test_convert_output/microwave_001_rm75_left_001_microwave_close",
+          assets=AssetsConfig(asset_id="ac1_right_004_drawer_close"),
+          base_config=DataConfig(prompt_from_task=True),
+      ),
+      weight_loader=weight_loaders.CheckpointWeightLoader("gs://openpi-assets/checkpoints/pi05_base/params"),
+      batch_size=16,
+      save_interval=5000,
+  ),
+
     TrainConfig(
         name="pi0_aloha_sim",
         model=pi0_config.Pi0Config(),

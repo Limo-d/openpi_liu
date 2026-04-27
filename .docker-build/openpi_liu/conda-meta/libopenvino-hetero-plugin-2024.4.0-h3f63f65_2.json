@@ -1,0 +1,45 @@
+{
+  "name": "libopenvino-hetero-plugin",
+  "version": "2024.4.0",
+  "build": "h3f63f65_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libopenvino-hetero-plugin-2024.4.0-h3f63f65_2.conda",
+  "md5": "00a6127960a3f41d4bfcabd35d5fbeec",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libopenvino-hetero-plugin-2024.4.0-h3f63f65_2.conda",
+  "sha256": "0c7cd10c9e3d99d6f23e4d7b48cd8e72aeb4a1c7acb801b6ca9add0f87f238d3",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=13",
+    "libopenvino 2024.4.0 hac27bb2_2",
+    "libstdcxx >=13",
+    "pugixml >=1.14,<1.15.0a0"
+  ],
+  "constrains": [],
+  "license": "",
+  "timestamp": 1729594718000,
+  "size": 197567,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-hetero-plugin-2024.4.0-h3f63f65_2.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-hetero-plugin-2024.4.0-h3f63f65_2",
+  "files": [
+    "lib/openvino-2024.4.0/libopenvino_hetero_plugin.so"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/openvino-2024.4.0/libopenvino_hetero_plugin.so",
+        "path_type": "hardlink",
+        "sha256": "873dfb5c232f87b5a81184c7f3cea00b343f9b6fc1e66f789607b2c8447c6882",
+        "size_in_bytes": 510136,
+        "sha256_in_prefix": "873dfb5c232f87b5a81184c7f3cea00b343f9b6fc1e66f789607b2c8447c6882"
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-hetero-plugin-2024.4.0-h3f63f65_2",
+    "type": 1
+  }
+}

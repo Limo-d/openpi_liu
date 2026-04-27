@@ -1,0 +1,53 @@
+{
+  "name": "libfreetype6",
+  "version": "2.14.1",
+  "build": "h73754d4_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libfreetype6-2.14.1-h73754d4_0.conda",
+  "md5": "8e7251989bca326a28f4a5ffbd74557a",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.14.1-h73754d4_0.conda",
+  "sha256": "4a7af818a3179fafb6c91111752954e29d3a2a950259c14a2fc7ba40a8b03652",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=14",
+    "libpng >=1.6.50,<1.7.0a0",
+    "libzlib >=1.3.1,<2.0a0"
+  ],
+  "constrains": [
+    "freetype >=2.14.1"
+  ],
+  "license": "GPL-2.0-only OR FTL",
+  "timestamp": 1757945416000,
+  "size": 386739,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/libfreetype6-2.14.1-h73754d4_0.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/libfreetype6-2.14.1-h73754d4_0",
+  "files": [
+    "lib/libfreetype.so.6",
+    "lib/libfreetype.so.6.20.4"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libfreetype.so.6",
+        "path_type": "softlink",
+        "sha256": "64806fc68155bf6a8751f596a62fa09e1272e9cbf4f49984e3ca38270dd570b1",
+        "size_in_bytes": 874552
+      },
+      {
+        "_path": "lib/libfreetype.so.6.20.4",
+        "path_type": "hardlink",
+        "sha256": "64806fc68155bf6a8751f596a62fa09e1272e9cbf4f49984e3ca38270dd570b1",
+        "size_in_bytes": 874552,
+        "sha256_in_prefix": "64806fc68155bf6a8751f596a62fa09e1272e9cbf4f49984e3ca38270dd570b1"
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/libfreetype6-2.14.1-h73754d4_0",
+    "type": 1
+  }
+}

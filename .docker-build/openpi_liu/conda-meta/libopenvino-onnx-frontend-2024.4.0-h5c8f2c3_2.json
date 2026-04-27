@@ -1,0 +1,54 @@
+{
+  "name": "libopenvino-onnx-frontend",
+  "version": "2024.4.0",
+  "build": "h5c8f2c3_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libopenvino-onnx-frontend-2024.4.0-h5c8f2c3_2.conda",
+  "md5": "e098caa87868e8dcc7ed5d011981207d",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libopenvino-onnx-frontend-2024.4.0-h5c8f2c3_2.conda",
+  "sha256": "b68c2ee5fd08c0974ad9395ea0de809b306c261485114cbcbbc0f55c1e0285b3",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libabseil * cxx17*",
+    "libabseil >=20240722.0,<20240723.0a0",
+    "libgcc >=13",
+    "libopenvino 2024.4.0 hac27bb2_2",
+    "libprotobuf >=5.28.2,<5.28.3.0a0",
+    "libstdcxx >=13"
+  ],
+  "constrains": [],
+  "license": "",
+  "timestamp": 1729594827000,
+  "size": 1559399,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-onnx-frontend-2024.4.0-h5c8f2c3_2.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-onnx-frontend-2024.4.0-h5c8f2c3_2",
+  "files": [
+    "lib/libopenvino_onnx_frontend.so.2024.4.0",
+    "lib/libopenvino_onnx_frontend.so.2440"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libopenvino_onnx_frontend.so.2024.4.0",
+        "path_type": "hardlink",
+        "sha256": "21e823fe5c5202b27ee1a44f95407ddde54fcddaefeec0b0a024b98549874ef8",
+        "size_in_bytes": 5590104,
+        "sha256_in_prefix": "21e823fe5c5202b27ee1a44f95407ddde54fcddaefeec0b0a024b98549874ef8"
+      },
+      {
+        "_path": "lib/libopenvino_onnx_frontend.so.2440",
+        "path_type": "softlink",
+        "sha256": "21e823fe5c5202b27ee1a44f95407ddde54fcddaefeec0b0a024b98549874ef8",
+        "size_in_bytes": 5590104
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-onnx-frontend-2024.4.0-h5c8f2c3_2",
+    "type": 1
+  }
+}

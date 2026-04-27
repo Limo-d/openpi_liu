@@ -1,0 +1,635 @@
+{
+  "name": "harfbuzz",
+  "version": "12.2.0",
+  "build": "h15599e2_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "harfbuzz-12.2.0-h15599e2_0.conda",
+  "md5": "b8690f53007e9b5ee2c2178dd4ac778c",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/harfbuzz-12.2.0-h15599e2_0.conda",
+  "sha256": "6bd8b22beb7d40562b2889dc68232c589ff0d11a5ad3addd41a8570d11f039d9",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "cairo >=1.18.4,<2.0a0",
+    "graphite2 >=1.3.14,<2.0a0",
+    "icu >=75.1,<76.0a0",
+    "libexpat >=2.7.1,<3.0a0",
+    "libfreetype >=2.14.1",
+    "libfreetype6 >=2.14.1",
+    "libgcc >=14",
+    "libglib >=2.86.1,<3.0a0",
+    "libstdcxx >=14",
+    "libzlib >=1.3.1,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1762372726000,
+  "size": 2411408,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/harfbuzz-12.2.0-h15599e2_0.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/harfbuzz-12.2.0-h15599e2_0",
+  "files": [
+    "bin/hb-info",
+    "bin/hb-shape",
+    "bin/hb-subset",
+    "bin/hb-view",
+    "include/harfbuzz/hb-aat-layout.h",
+    "include/harfbuzz/hb-aat.h",
+    "include/harfbuzz/hb-blob.h",
+    "include/harfbuzz/hb-buffer.h",
+    "include/harfbuzz/hb-cairo.h",
+    "include/harfbuzz/hb-common.h",
+    "include/harfbuzz/hb-cplusplus.hh",
+    "include/harfbuzz/hb-deprecated.h",
+    "include/harfbuzz/hb-draw.h",
+    "include/harfbuzz/hb-face.h",
+    "include/harfbuzz/hb-features.h",
+    "include/harfbuzz/hb-font.h",
+    "include/harfbuzz/hb-ft.h",
+    "include/harfbuzz/hb-glib.h",
+    "include/harfbuzz/hb-gobject-enums.h",
+    "include/harfbuzz/hb-gobject-structs.h",
+    "include/harfbuzz/hb-gobject.h",
+    "include/harfbuzz/hb-graphite2.h",
+    "include/harfbuzz/hb-icu.h",
+    "include/harfbuzz/hb-map.h",
+    "include/harfbuzz/hb-ot-color.h",
+    "include/harfbuzz/hb-ot-deprecated.h",
+    "include/harfbuzz/hb-ot-font.h",
+    "include/harfbuzz/hb-ot-layout.h",
+    "include/harfbuzz/hb-ot-math.h",
+    "include/harfbuzz/hb-ot-meta.h",
+    "include/harfbuzz/hb-ot-metrics.h",
+    "include/harfbuzz/hb-ot-name.h",
+    "include/harfbuzz/hb-ot-shape.h",
+    "include/harfbuzz/hb-ot-var.h",
+    "include/harfbuzz/hb-ot.h",
+    "include/harfbuzz/hb-paint.h",
+    "include/harfbuzz/hb-script-list.h",
+    "include/harfbuzz/hb-set.h",
+    "include/harfbuzz/hb-shape-plan.h",
+    "include/harfbuzz/hb-shape.h",
+    "include/harfbuzz/hb-style.h",
+    "include/harfbuzz/hb-subset-serialize.h",
+    "include/harfbuzz/hb-subset.h",
+    "include/harfbuzz/hb-unicode.h",
+    "include/harfbuzz/hb-version.h",
+    "include/harfbuzz/hb.h",
+    "lib/cmake/harfbuzz/harfbuzz-config.cmake",
+    "lib/girepository-1.0/HarfBuzz-0.0.typelib",
+    "lib/libharfbuzz-cairo.a",
+    "lib/libharfbuzz-cairo.so",
+    "lib/libharfbuzz-cairo.so.0",
+    "lib/libharfbuzz-cairo.so.0.61220.0",
+    "lib/libharfbuzz-gobject.a",
+    "lib/libharfbuzz-gobject.so",
+    "lib/libharfbuzz-gobject.so.0",
+    "lib/libharfbuzz-gobject.so.0.61220.0",
+    "lib/libharfbuzz-icu.a",
+    "lib/libharfbuzz-icu.so",
+    "lib/libharfbuzz-icu.so.0",
+    "lib/libharfbuzz-icu.so.0.61220.0",
+    "lib/libharfbuzz-subset.a",
+    "lib/libharfbuzz-subset.so",
+    "lib/libharfbuzz-subset.so.0",
+    "lib/libharfbuzz-subset.so.0.61220.0",
+    "lib/libharfbuzz.a",
+    "lib/libharfbuzz.so",
+    "lib/libharfbuzz.so.0",
+    "lib/libharfbuzz.so.0.61220.0",
+    "lib/pkgconfig/harfbuzz-cairo.pc",
+    "lib/pkgconfig/harfbuzz-gobject.pc",
+    "lib/pkgconfig/harfbuzz-icu.pc",
+    "lib/pkgconfig/harfbuzz-subset.pc",
+    "lib/pkgconfig/harfbuzz.pc",
+    "share/gir-1.0/HarfBuzz-0.0.gir"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/hb-info",
+        "path_type": "hardlink",
+        "sha256": "46ca8f65e1f2d2ad8e9bc0d00a08e0ef3f15359f6390ce9cbfbd14f61ff2a62a",
+        "size_in_bytes": 66056,
+        "sha256_in_prefix": "46ca8f65e1f2d2ad8e9bc0d00a08e0ef3f15359f6390ce9cbfbd14f61ff2a62a"
+      },
+      {
+        "_path": "bin/hb-shape",
+        "path_type": "hardlink",
+        "sha256": "387c2f9fbe122568a01d3de916fbbe36f2496345d02e4314b837980d6fe10d4f",
+        "size_in_bytes": 62608,
+        "sha256_in_prefix": "387c2f9fbe122568a01d3de916fbbe36f2496345d02e4314b837980d6fe10d4f"
+      },
+      {
+        "_path": "bin/hb-subset",
+        "path_type": "hardlink",
+        "sha256": "66ef8ad6b97c681e7614f3ebbeec7fe53f7abf55a6fb6ac8d5b74d7830b78b8c",
+        "size_in_bytes": 57040,
+        "sha256_in_prefix": "66ef8ad6b97c681e7614f3ebbeec7fe53f7abf55a6fb6ac8d5b74d7830b78b8c"
+      },
+      {
+        "_path": "bin/hb-view",
+        "path_type": "hardlink",
+        "sha256": "3188b6f0d2d660b5e34df0428cd1d11aa58cc62ffc798eb5241a9b3ad6a7707c",
+        "size_in_bytes": 88616,
+        "sha256_in_prefix": "3188b6f0d2d660b5e34df0428cd1d11aa58cc62ffc798eb5241a9b3ad6a7707c"
+      },
+      {
+        "_path": "include/harfbuzz/hb-aat-layout.h",
+        "path_type": "hardlink",
+        "sha256": "19260855effa365dabbea60543813bdb88c67835aa347b7970e416906f3ff392",
+        "size_in_bytes": 57382,
+        "sha256_in_prefix": "19260855effa365dabbea60543813bdb88c67835aa347b7970e416906f3ff392"
+      },
+      {
+        "_path": "include/harfbuzz/hb-aat.h",
+        "path_type": "hardlink",
+        "sha256": "bce10093cad39cfbd5355d763368b22a04ae2bec9289ef0642e5f752bd6e79ff",
+        "size_in_bytes": 1243,
+        "sha256_in_prefix": "bce10093cad39cfbd5355d763368b22a04ae2bec9289ef0642e5f752bd6e79ff"
+      },
+      {
+        "_path": "include/harfbuzz/hb-blob.h",
+        "path_type": "hardlink",
+        "sha256": "710fe0a1be3b3a344154939be9bf6cc30674f6abd4ae0fcc0d3144b9d6b9a6bd",
+        "size_in_bytes": 4731,
+        "sha256_in_prefix": "710fe0a1be3b3a344154939be9bf6cc30674f6abd4ae0fcc0d3144b9d6b9a6bd"
+      },
+      {
+        "_path": "include/harfbuzz/hb-buffer.h",
+        "path_type": "hardlink",
+        "sha256": "22a8f215df04e619d74e073f6f7849b65231274a6c807398d505f7d70a5418d7",
+        "size_in_bytes": 31540,
+        "sha256_in_prefix": "22a8f215df04e619d74e073f6f7849b65231274a6c807398d505f7d70a5418d7"
+      },
+      {
+        "_path": "include/harfbuzz/hb-cairo.h",
+        "path_type": "hardlink",
+        "sha256": "ca71ef1a2f5210ed65294fb9f96b90973a2baa60e2ef8c2702404e13fd3b186d",
+        "size_in_bytes": 3097,
+        "sha256_in_prefix": "ca71ef1a2f5210ed65294fb9f96b90973a2baa60e2ef8c2702404e13fd3b186d"
+      },
+      {
+        "_path": "include/harfbuzz/hb-common.h",
+        "path_type": "hardlink",
+        "sha256": "a8d4765469856d6a34ea2fad587665cdae6aba8922a985eb4d715efce3027f74",
+        "size_in_bytes": 13195,
+        "sha256_in_prefix": "a8d4765469856d6a34ea2fad587665cdae6aba8922a985eb4d715efce3027f74"
+      },
+      {
+        "_path": "include/harfbuzz/hb-cplusplus.hh",
+        "path_type": "hardlink",
+        "sha256": "c876fcc980aa6c9e1ee59bece5724f32076f60d9acf998beedaa8519e9aece8a",
+        "size_in_bytes": 6262,
+        "sha256_in_prefix": "c876fcc980aa6c9e1ee59bece5724f32076f60d9acf998beedaa8519e9aece8a"
+      },
+      {
+        "_path": "include/harfbuzz/hb-deprecated.h",
+        "path_type": "hardlink",
+        "sha256": "d0b32b536185fc9ee042e5371b581c330fb871d546a7c8a775f7d6d635b7dfb5",
+        "size_in_bytes": 13343,
+        "sha256_in_prefix": "d0b32b536185fc9ee042e5371b581c330fb871d546a7c8a775f7d6d635b7dfb5"
+      },
+      {
+        "_path": "include/harfbuzz/hb-draw.h",
+        "path_type": "hardlink",
+        "sha256": "11ca1a975ec0262120649e8164d323aaa4e652dad53bd87eb2a89356b8706d1b",
+        "size_in_bytes": 10111,
+        "sha256_in_prefix": "11ca1a975ec0262120649e8164d323aaa4e652dad53bd87eb2a89356b8706d1b"
+      },
+      {
+        "_path": "include/harfbuzz/hb-face.h",
+        "path_type": "hardlink",
+        "sha256": "1e6b179f97b055c48aaadfe31adc20a090cf463336e7d11b83b834667e88f9dc",
+        "size_in_bytes": 6453,
+        "sha256_in_prefix": "1e6b179f97b055c48aaadfe31adc20a090cf463336e7d11b83b834667e88f9dc"
+      },
+      {
+        "_path": "include/harfbuzz/hb-features.h",
+        "path_type": "hardlink",
+        "sha256": "894b23ed27c75cdb3c41be63dff2ff2fc7a93f1e4f6560286ca4218cd157fb0e",
+        "size_in_bytes": 2610,
+        "sha256_in_prefix": "894b23ed27c75cdb3c41be63dff2ff2fc7a93f1e4f6560286ca4218cd157fb0e"
+      },
+      {
+        "_path": "include/harfbuzz/hb-font.h",
+        "path_type": "hardlink",
+        "sha256": "a7b0cb846e3cad88578a2435483bf64f6b164d4a63a53e4d79e6228bc0053e73",
+        "size_in_bytes": 41731,
+        "sha256_in_prefix": "a7b0cb846e3cad88578a2435483bf64f6b164d4a63a53e4d79e6228bc0053e73"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ft.h",
+        "path_type": "hardlink",
+        "sha256": "e5a128de581bad91eec64eb057a26dbb4539b60cafa6017d5ca2578cfe0de3e8",
+        "size_in_bytes": 4839,
+        "sha256_in_prefix": "e5a128de581bad91eec64eb057a26dbb4539b60cafa6017d5ca2578cfe0de3e8"
+      },
+      {
+        "_path": "include/harfbuzz/hb-glib.h",
+        "path_type": "hardlink",
+        "sha256": "05402cbae1f44fc2587ea8f59afa235107f9e568e5a4aa93c12ed2727de74aac",
+        "size_in_bytes": 1625,
+        "sha256_in_prefix": "05402cbae1f44fc2587ea8f59afa235107f9e568e5a4aa93c12ed2727de74aac"
+      },
+      {
+        "_path": "include/harfbuzz/hb-gobject-enums.h",
+        "path_type": "hardlink",
+        "sha256": "586317bd41d762b7191b2063af05cf15c7d6c4a7a2d4a99ca43a08d4fa0dc9f9",
+        "size_in_bytes": 5980,
+        "sha256_in_prefix": "586317bd41d762b7191b2063af05cf15c7d6c4a7a2d4a99ca43a08d4fa0dc9f9"
+      },
+      {
+        "_path": "include/harfbuzz/hb-gobject-structs.h",
+        "path_type": "hardlink",
+        "sha256": "43eb2a7d5a6ac89b9b1d30df278c9ceae429f4f309a54e3bdc0a4bd86b5fac6b",
+        "size_in_bytes": 4236,
+        "sha256_in_prefix": "43eb2a7d5a6ac89b9b1d30df278c9ceae429f4f309a54e3bdc0a4bd86b5fac6b"
+      },
+      {
+        "_path": "include/harfbuzz/hb-gobject.h",
+        "path_type": "hardlink",
+        "sha256": "98639ef9185189a968e606db6429a024c363809df2b654297f6aecb59236dbc4",
+        "size_in_bytes": 1335,
+        "sha256_in_prefix": "98639ef9185189a968e606db6429a024c363809df2b654297f6aecb59236dbc4"
+      },
+      {
+        "_path": "include/harfbuzz/hb-graphite2.h",
+        "path_type": "hardlink",
+        "sha256": "98180c71960325ae9a9c886859547f56899504072da6935ae977cb5e7b2586da",
+        "size_in_bytes": 1723,
+        "sha256_in_prefix": "98180c71960325ae9a9c886859547f56899504072da6935ae977cb5e7b2586da"
+      },
+      {
+        "_path": "include/harfbuzz/hb-icu.h",
+        "path_type": "hardlink",
+        "sha256": "f2eaa478e7ecc533be912d75288e6fa8c2157191edbc03b2bd68c302bbcd0f6e",
+        "size_in_bytes": 1525,
+        "sha256_in_prefix": "f2eaa478e7ecc533be912d75288e6fa8c2157191edbc03b2bd68c302bbcd0f6e"
+      },
+      {
+        "_path": "include/harfbuzz/hb-map.h",
+        "path_type": "hardlink",
+        "sha256": "b073aa19718e43e3535caeddc0015a4e45a89032a76059cc5ab8f3f0d220bece",
+        "size_in_bytes": 3347,
+        "sha256_in_prefix": "b073aa19718e43e3535caeddc0015a4e45a89032a76059cc5ab8f3f0d220bece"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ot-color.h",
+        "path_type": "hardlink",
+        "sha256": "3216a51aabe5e3961e2c11af854ddad57471009cccd8790e2d26e18eaa1f139c",
+        "size_in_bytes": 4471,
+        "sha256_in_prefix": "3216a51aabe5e3961e2c11af854ddad57471009cccd8790e2d26e18eaa1f139c"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ot-deprecated.h",
+        "path_type": "hardlink",
+        "sha256": "c3a9878ac0633d5e6d7e16821114ad4555458a6924100581f0d16fef5728b1c4",
+        "size_in_bytes": 4130,
+        "sha256_in_prefix": "c3a9878ac0633d5e6d7e16821114ad4555458a6924100581f0d16fef5728b1c4"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ot-font.h",
+        "path_type": "hardlink",
+        "sha256": "e62d178aa73ef9c80b08d3c076db3e99bb8cb4e8219e978e793ef7ffe965f8f1",
+        "size_in_bytes": 1410,
+        "sha256_in_prefix": "e62d178aa73ef9c80b08d3c076db3e99bb8cb4e8219e978e793ef7ffe965f8f1"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ot-layout.h",
+        "path_type": "hardlink",
+        "sha256": "c7b0024750a50cef84cc81d49188e5ceab441ed0c24809fcb63ddcc449691f1c",
+        "size_in_bytes": 19223,
+        "sha256_in_prefix": "c7b0024750a50cef84cc81d49188e5ceab441ed0c24809fcb63ddcc449691f1c"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ot-math.h",
+        "path_type": "hardlink",
+        "sha256": "4e737e5ed9dcb3db18a64534a1ff2faf638ef720dc30db0ee821324099432f90",
+        "size_in_bytes": 13761,
+        "sha256_in_prefix": "4e737e5ed9dcb3db18a64534a1ff2faf638ef720dc30db0ee821324099432f90"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ot-meta.h",
+        "path_type": "hardlink",
+        "sha256": "1d38c9bcbc0d417f8b7e0e818c2f5f9b83d2abddc39f2f116cc0ae84157a572d",
+        "size_in_bytes": 2553,
+        "sha256_in_prefix": "1d38c9bcbc0d417f8b7e0e818c2f5f9b83d2abddc39f2f116cc0ae84157a572d"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ot-metrics.h",
+        "path_type": "hardlink",
+        "sha256": "c65239f100590cf1b1f647bba6ccd1a548a4e89cb80978601ca3050e9884e724",
+        "size_in_bytes": 6020,
+        "sha256_in_prefix": "c65239f100590cf1b1f647bba6ccd1a548a4e89cb80978601ca3050e9884e724"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ot-name.h",
+        "path_type": "hardlink",
+        "sha256": "5be924687f71a0f98149b1987f3de3fd766ed9e84c4e144250e97048a36cb1ac",
+        "size_in_bytes": 5536,
+        "sha256_in_prefix": "5be924687f71a0f98149b1987f3de3fd766ed9e84c4e144250e97048a36cb1ac"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ot-shape.h",
+        "path_type": "hardlink",
+        "sha256": "5d741f9ae672d4b71aae4d604ed4fe4a9077b84c4b2a9b46f1307f2472e8c4df",
+        "size_in_bytes": 1972,
+        "sha256_in_prefix": "5d741f9ae672d4b71aae4d604ed4fe4a9077b84c4b2a9b46f1307f2472e8c4df"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ot-var.h",
+        "path_type": "hardlink",
+        "sha256": "9c438bc34f43afcc95c3f5f390b929903156af93e19473fc29daa650d98cf20e",
+        "size_in_bytes": 5209,
+        "sha256_in_prefix": "9c438bc34f43afcc95c3f5f390b929903156af93e19473fc29daa650d98cf20e"
+      },
+      {
+        "_path": "include/harfbuzz/hb-ot.h",
+        "path_type": "hardlink",
+        "sha256": "c5c821c47756741bae7a0121f440391a28d5e188824469f2281dd08b8c655a16",
+        "size_in_bytes": 1502,
+        "sha256_in_prefix": "c5c821c47756741bae7a0121f440391a28d5e188824469f2281dd08b8c655a16"
+      },
+      {
+        "_path": "include/harfbuzz/hb-paint.h",
+        "path_type": "hardlink",
+        "sha256": "a88458802714be88b79432f32404d9e520466ea1a19ae42928e8ff35b09830bc",
+        "size_in_bytes": 40140,
+        "sha256_in_prefix": "a88458802714be88b79432f32404d9e520466ea1a19ae42928e8ff35b09830bc"
+      },
+      {
+        "_path": "include/harfbuzz/hb-script-list.h",
+        "path_type": "hardlink",
+        "sha256": "73db45e9b304ec07c6d45f3889616bd942ad5cb7ecb094eb9ad95793f875bd8a",
+        "size_in_bytes": 20312,
+        "sha256_in_prefix": "73db45e9b304ec07c6d45f3889616bd942ad5cb7ecb094eb9ad95793f875bd8a"
+      },
+      {
+        "_path": "include/harfbuzz/hb-set.h",
+        "path_type": "hardlink",
+        "sha256": "0ee36c1a0926e51bb2a050687930db464b8e719f5823cd93a0c96226b8ccb783",
+        "size_in_bytes": 5054,
+        "sha256_in_prefix": "0ee36c1a0926e51bb2a050687930db464b8e719f5823cd93a0c96226b8ccb783"
+      },
+      {
+        "_path": "include/harfbuzz/hb-shape-plan.h",
+        "path_type": "hardlink",
+        "sha256": "03555c82558fa347e96549ec99698fae790c2cfb9ee795c5ea48ff4134e06224",
+        "size_in_bytes": 4121,
+        "sha256_in_prefix": "03555c82558fa347e96549ec99698fae790c2cfb9ee795c5ea48ff4134e06224"
+      },
+      {
+        "_path": "include/harfbuzz/hb-shape.h",
+        "path_type": "hardlink",
+        "sha256": "3adfcf510853bc118a120b7633c0e4d15134e4ac4bdf7911cb85511887e7e328",
+        "size_in_bytes": 2344,
+        "sha256_in_prefix": "3adfcf510853bc118a120b7633c0e4d15134e4ac4bdf7911cb85511887e7e328"
+      },
+      {
+        "_path": "include/harfbuzz/hb-style.h",
+        "path_type": "hardlink",
+        "sha256": "6e88aec3ae6db176b37e4d6089923f78859134a26fd12b33b40b772e91673b5a",
+        "size_in_bytes": 3340,
+        "sha256_in_prefix": "6e88aec3ae6db176b37e4d6089923f78859134a26fd12b33b40b772e91673b5a"
+      },
+      {
+        "_path": "include/harfbuzz/hb-subset-serialize.h",
+        "path_type": "hardlink",
+        "sha256": "cd0a15ab76193618e82077b53735338d4c5581d7c1718c3af2fafeac1161b13a",
+        "size_in_bytes": 2639,
+        "sha256_in_prefix": "cd0a15ab76193618e82077b53735338d4c5581d7c1718c3af2fafeac1161b13a"
+      },
+      {
+        "_path": "include/harfbuzz/hb-subset.h",
+        "path_type": "hardlink",
+        "sha256": "607fe0d01e62dc37db99c8a983095d74716d4148f20556fe8a4ced2b570f1ebe",
+        "size_in_bytes": 10488,
+        "sha256_in_prefix": "607fe0d01e62dc37db99c8a983095d74716d4148f20556fe8a4ced2b570f1ebe"
+      },
+      {
+        "_path": "include/harfbuzz/hb-unicode.h",
+        "path_type": "hardlink",
+        "sha256": "6131f0eb9e411fa392101f58793f4e4347ec3bc6fe45226736b186004cea8038",
+        "size_in_bytes": 22980,
+        "sha256_in_prefix": "6131f0eb9e411fa392101f58793f4e4347ec3bc6fe45226736b186004cea8038"
+      },
+      {
+        "_path": "include/harfbuzz/hb-version.h",
+        "path_type": "hardlink",
+        "sha256": "cd6aa5c4ca517e9160649b7c787891302231c5de6534bd6a9e845bd31b5c5cc8",
+        "size_in_bytes": 2597,
+        "sha256_in_prefix": "cd6aa5c4ca517e9160649b7c787891302231c5de6534bd6a9e845bd31b5c5cc8"
+      },
+      {
+        "_path": "include/harfbuzz/hb.h",
+        "path_type": "hardlink",
+        "sha256": "31a1b53db3ee4395916e6d4f105b2c64772b8037bbb97d0e6d1e4a905eb6c6c9",
+        "size_in_bytes": 1555,
+        "sha256_in_prefix": "31a1b53db3ee4395916e6d4f105b2c64772b8037bbb97d0e6d1e4a905eb6c6c9"
+      },
+      {
+        "_path": "lib/cmake/harfbuzz/harfbuzz-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "0322e249cab64395287f984ca4a1f86e2b850b2a2de191f02b917cb5ab080123",
+        "size_in_bytes": 2146,
+        "sha256_in_prefix": "0322e249cab64395287f984ca4a1f86e2b850b2a2de191f02b917cb5ab080123"
+      },
+      {
+        "_path": "lib/girepository-1.0/HarfBuzz-0.0.typelib",
+        "path_type": "hardlink",
+        "sha256": "640118c358c4c266218fcacfcdd894bc6fd3e78b890c447147aa1c49d1258355",
+        "size_in_bytes": 153128,
+        "sha256_in_prefix": "640118c358c4c266218fcacfcdd894bc6fd3e78b890c447147aa1c49d1258355"
+      },
+      {
+        "_path": "lib/libharfbuzz-cairo.a",
+        "path_type": "hardlink",
+        "sha256": "421993b145d8ec86b7e44fc021dbcbb1338415bd4f1a78984709e6f70149efe3",
+        "size_in_bytes": 74538,
+        "sha256_in_prefix": "421993b145d8ec86b7e44fc021dbcbb1338415bd4f1a78984709e6f70149efe3"
+      },
+      {
+        "_path": "lib/libharfbuzz-cairo.so",
+        "path_type": "softlink",
+        "sha256": "4c2c4e17441c98830b5817306691baa27c6190d755e409681418ac80cb7c9665",
+        "size_in_bytes": 68256
+      },
+      {
+        "_path": "lib/libharfbuzz-cairo.so.0",
+        "path_type": "softlink",
+        "sha256": "4c2c4e17441c98830b5817306691baa27c6190d755e409681418ac80cb7c9665",
+        "size_in_bytes": 68256
+      },
+      {
+        "_path": "lib/libharfbuzz-cairo.so.0.61220.0",
+        "path_type": "hardlink",
+        "sha256": "4c2c4e17441c98830b5817306691baa27c6190d755e409681418ac80cb7c9665",
+        "size_in_bytes": 68256,
+        "sha256_in_prefix": "4c2c4e17441c98830b5817306691baa27c6190d755e409681418ac80cb7c9665"
+      },
+      {
+        "_path": "lib/libharfbuzz-gobject.a",
+        "path_type": "hardlink",
+        "sha256": "d2e0271acc451d093c3a0227f9de519dd959b0cbb83bd0dec8a49d8af78980cd",
+        "size_in_bytes": 159118,
+        "sha256_in_prefix": "d2e0271acc451d093c3a0227f9de519dd959b0cbb83bd0dec8a49d8af78980cd"
+      },
+      {
+        "_path": "lib/libharfbuzz-gobject.so",
+        "path_type": "softlink",
+        "sha256": "cc5b33917f6a49f3bf39294f0f24d6ed2eb9c6c8446977d2a6d0bcd8cb8cb68e",
+        "size_in_bytes": 141352
+      },
+      {
+        "_path": "lib/libharfbuzz-gobject.so.0",
+        "path_type": "softlink",
+        "sha256": "cc5b33917f6a49f3bf39294f0f24d6ed2eb9c6c8446977d2a6d0bcd8cb8cb68e",
+        "size_in_bytes": 141352
+      },
+      {
+        "_path": "lib/libharfbuzz-gobject.so.0.61220.0",
+        "path_type": "hardlink",
+        "sha256": "cc5b33917f6a49f3bf39294f0f24d6ed2eb9c6c8446977d2a6d0bcd8cb8cb68e",
+        "size_in_bytes": 141352,
+        "sha256_in_prefix": "cc5b33917f6a49f3bf39294f0f24d6ed2eb9c6c8446977d2a6d0bcd8cb8cb68e"
+      },
+      {
+        "_path": "lib/libharfbuzz-icu.a",
+        "path_type": "hardlink",
+        "sha256": "49a92c66a397a4356b597ccb27df1fe9bcc969efc9e7b1a2433b631f658f738a",
+        "size_in_bytes": 8364,
+        "sha256_in_prefix": "49a92c66a397a4356b597ccb27df1fe9bcc969efc9e7b1a2433b631f658f738a"
+      },
+      {
+        "_path": "lib/libharfbuzz-icu.so",
+        "path_type": "softlink",
+        "sha256": "32703e58d466776679f47af989e277c8a990123e7b574bcb40c5f7cdce5f3c5c",
+        "size_in_bytes": 17232
+      },
+      {
+        "_path": "lib/libharfbuzz-icu.so.0",
+        "path_type": "softlink",
+        "sha256": "32703e58d466776679f47af989e277c8a990123e7b574bcb40c5f7cdce5f3c5c",
+        "size_in_bytes": 17232
+      },
+      {
+        "_path": "lib/libharfbuzz-icu.so.0.61220.0",
+        "path_type": "hardlink",
+        "sha256": "32703e58d466776679f47af989e277c8a990123e7b574bcb40c5f7cdce5f3c5c",
+        "size_in_bytes": 17232,
+        "sha256_in_prefix": "32703e58d466776679f47af989e277c8a990123e7b574bcb40c5f7cdce5f3c5c"
+      },
+      {
+        "_path": "lib/libharfbuzz-subset.a",
+        "path_type": "hardlink",
+        "sha256": "363fca3b52d48b2d55ebba3f85d23e1fa782391b6c1a9268dcd34028234b0945",
+        "size_in_bytes": 5030994,
+        "sha256_in_prefix": "363fca3b52d48b2d55ebba3f85d23e1fa782391b6c1a9268dcd34028234b0945"
+      },
+      {
+        "_path": "lib/libharfbuzz-subset.so",
+        "path_type": "softlink",
+        "sha256": "9c4fbf43b99d3ec8892e67d119caedd5b4a270389d680b8a6d72e54fa083f183",
+        "size_in_bytes": 1539080
+      },
+      {
+        "_path": "lib/libharfbuzz-subset.so.0",
+        "path_type": "softlink",
+        "sha256": "9c4fbf43b99d3ec8892e67d119caedd5b4a270389d680b8a6d72e54fa083f183",
+        "size_in_bytes": 1539080
+      },
+      {
+        "_path": "lib/libharfbuzz-subset.so.0.61220.0",
+        "path_type": "hardlink",
+        "sha256": "9c4fbf43b99d3ec8892e67d119caedd5b4a270389d680b8a6d72e54fa083f183",
+        "size_in_bytes": 1539080,
+        "sha256_in_prefix": "9c4fbf43b99d3ec8892e67d119caedd5b4a270389d680b8a6d72e54fa083f183"
+      },
+      {
+        "_path": "lib/libharfbuzz.a",
+        "path_type": "hardlink",
+        "sha256": "ed2873400c4a54e818ccdd78eb8252a3efbfe2eecb39326b2ecd610a3ba5d736",
+        "size_in_bytes": 2975436,
+        "sha256_in_prefix": "ed2873400c4a54e818ccdd78eb8252a3efbfe2eecb39326b2ecd610a3ba5d736"
+      },
+      {
+        "_path": "lib/libharfbuzz.so",
+        "path_type": "softlink",
+        "sha256": "e0484e5e4c2244961ecd502cfe62337060c1e41c710fef93c39edcf0384d3b14",
+        "size_in_bytes": 1574520
+      },
+      {
+        "_path": "lib/libharfbuzz.so.0",
+        "path_type": "softlink",
+        "sha256": "e0484e5e4c2244961ecd502cfe62337060c1e41c710fef93c39edcf0384d3b14",
+        "size_in_bytes": 1574520
+      },
+      {
+        "_path": "lib/libharfbuzz.so.0.61220.0",
+        "path_type": "hardlink",
+        "sha256": "e0484e5e4c2244961ecd502cfe62337060c1e41c710fef93c39edcf0384d3b14",
+        "size_in_bytes": 1574520,
+        "sha256_in_prefix": "e0484e5e4c2244961ecd502cfe62337060c1e41c710fef93c39edcf0384d3b14"
+      },
+      {
+        "_path": "lib/pkgconfig/harfbuzz-cairo.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/harfbuzz_1762372372540/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "7bc57b312b9dd242a632d520ff24e72009a44a1cce8b85b4f25d97c3e4ac79ea",
+        "size_in_bytes": 633,
+        "sha256_in_prefix": "d9cca9c1f8647b7933fe539f1299681468bedc6a35738363cf59918baf222491"
+      },
+      {
+        "_path": "lib/pkgconfig/harfbuzz-gobject.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/harfbuzz_1762372372540/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "66a9455d062f73a2c9a6da045448dc15a2efedc9fa9d2f1e293eb1ef22db0c93",
+        "size_in_bytes": 560,
+        "sha256_in_prefix": "e7fe55afe254115f4b232d207bde5b5e7743be3b8d5a5ce424b5f6476fd05bfb"
+      },
+      {
+        "_path": "lib/pkgconfig/harfbuzz-icu.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/harfbuzz_1762372372540/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a15b386fea70d54f3f5f27d59ede2962059d9b5097ab48f57d5f84ec6c03aab9",
+        "size_in_bytes": 537,
+        "sha256_in_prefix": "25c2e3d538c58ab1dfcb979c23fd403141d316f3b67f112c0d00091bd2741029"
+      },
+      {
+        "_path": "lib/pkgconfig/harfbuzz-subset.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/harfbuzz_1762372372540/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "6a833ad8438cde4ddb98b1c8c3dca26afdf37fcae65f4140f8dbb0cfc9d9f4b4",
+        "size_in_bytes": 505,
+        "sha256_in_prefix": "3fdb018cce2741b53ceb5e14d9aa213959b9932e67247f5e2b86232b91c1517c"
+      },
+      {
+        "_path": "lib/pkgconfig/harfbuzz.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/harfbuzz_1762372372540/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "07df28e16d9161a08efdbd7e381172d471ce45ab5a112ac347febde4ba734fe5",
+        "size_in_bytes": 558,
+        "sha256_in_prefix": "673edebc2c5d393335f083615f158196fd98a3ea33f9031ef0bf31ec486a139b"
+      },
+      {
+        "_path": "share/gir-1.0/HarfBuzz-0.0.gir",
+        "path_type": "hardlink",
+        "sha256": "6f614668a276c73eadfa6d7ba904e3675f8d19a32926ba7d27e4d56ac1573f7f",
+        "size_in_bytes": 1409781,
+        "sha256_in_prefix": "6f614668a276c73eadfa6d7ba904e3675f8d19a32926ba7d27e4d56ac1573f7f"
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/harfbuzz-12.2.0-h15599e2_0",
+    "type": 1
+  }
+}

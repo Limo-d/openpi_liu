@@ -1,0 +1,82 @@
+{
+  "name": "x264",
+  "version": "1!164.3095",
+  "build": "h166bdaf_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "x264-1!164.3095-h166bdaf_2.tar.bz2",
+  "md5": "6c99772d483f566d59e25037fea2c4b1",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/x264-1!164.3095-h166bdaf_2.tar.bz2",
+  "sha256": "175315eb3d6ea1f64a6ce470be00fa2ee59980108f246d3072ab8b977cb048a5",
+  "depends": [
+    "libgcc-ng >=12"
+  ],
+  "constrains": [],
+  "license": "GPL-2.0-or-later",
+  "timestamp": 1660323080000,
+  "size": 897548,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/x264-1!164.3095-h166bdaf_2.tar.bz2",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/x264-1!164.3095-h166bdaf_2",
+  "files": [
+    "bin/x264",
+    "include/x264.h",
+    "include/x264_config.h",
+    "lib/libx264.so",
+    "lib/libx264.so.164",
+    "lib/pkgconfig/x264.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/x264",
+        "path_type": "hardlink",
+        "sha256": "a72e24c48c4e74b8df42e265600894bc92f2354722a8f189125ec015a1483158",
+        "size_in_bytes": 174264,
+        "sha256_in_prefix": "a72e24c48c4e74b8df42e265600894bc92f2354722a8f189125ec015a1483158"
+      },
+      {
+        "_path": "include/x264.h",
+        "path_type": "hardlink",
+        "sha256": "c585f3c245b4d84a6e80bc18e79d928941a0d68851d66ef417ec1656f877dc3f",
+        "size_in_bytes": 48650,
+        "sha256_in_prefix": "c585f3c245b4d84a6e80bc18e79d928941a0d68851d66ef417ec1656f877dc3f"
+      },
+      {
+        "_path": "include/x264_config.h",
+        "path_type": "hardlink",
+        "sha256": "2ae550d68aef97610a2ced6b88aa398e6c946278eb7902e5c6bde7ffb1c970c3",
+        "size_in_bytes": 243,
+        "sha256_in_prefix": "2ae550d68aef97610a2ced6b88aa398e6c946278eb7902e5c6bde7ffb1c970c3"
+      },
+      {
+        "_path": "lib/libx264.so",
+        "path_type": "softlink",
+        "sha256": "0c14e0dce14568e03e6d437c2b00e4786ca1cd655b8ad4cb4d8b19debcedbae9",
+        "size_in_bytes": 2038224
+      },
+      {
+        "_path": "lib/libx264.so.164",
+        "path_type": "hardlink",
+        "sha256": "0c14e0dce14568e03e6d437c2b00e4786ca1cd655b8ad4cb4d8b19debcedbae9",
+        "size_in_bytes": 2038224,
+        "sha256_in_prefix": "0c14e0dce14568e03e6d437c2b00e4786ca1cd655b8ad4cb4d8b19debcedbae9"
+      },
+      {
+        "_path": "lib/pkgconfig/x264.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/x264_1660322933624/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "48db1d891d432dc3e4d79bcb3b00e29360ecf3fffa639309d43966ec04798d1a",
+        "size_in_bytes": 534,
+        "sha256_in_prefix": "985ff227f40a461ca477b69302d34f70fed3807ba901fdec1c2b6140fe285c69"
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/x264-1!164.3095-h166bdaf_2",
+    "type": 1
+  }
+}

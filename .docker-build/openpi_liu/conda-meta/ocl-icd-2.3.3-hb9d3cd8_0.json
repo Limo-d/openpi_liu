@@ -1,0 +1,113 @@
+{
+  "name": "ocl-icd",
+  "version": "2.3.3",
+  "build": "hb9d3cd8_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "ocl-icd-2.3.3-hb9d3cd8_0.conda",
+  "md5": "56f8947aa9d5cf37b0b3d43b83f34192",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/ocl-icd-2.3.3-hb9d3cd8_0.conda",
+  "sha256": "2254dae821b286fb57c61895f2b40e3571a070910fdab79a948ff703e1ea807b",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=13",
+    "opencl-headers >=2024.10.24"
+  ],
+  "constrains": [],
+  "license": "BSD-2-Clause",
+  "timestamp": 1743700382000,
+  "size": 106742,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/ocl-icd-2.3.3-hb9d3cd8_0.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/ocl-icd-2.3.3-hb9d3cd8_0",
+  "files": [
+    "bin/cllayerinfo",
+    "etc/OpenCL/vendors/.conda_keep",
+    "include/ocl_icd.h",
+    "lib/libOpenCL.so",
+    "lib/libOpenCL.so.1",
+    "lib/libOpenCL.so.1.0.0",
+    "lib/pkgconfig/OpenCL.pc",
+    "lib/pkgconfig/ocl-icd.pc",
+    "share/doc/ocl-icd/examples/ocl_icd_bindings.c"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/cllayerinfo",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/ocl-icd_1743700184160/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "8f601ece781cd41f25c66c20611107286ffcc3eadda6fbf76bbe3a09803d59f7",
+        "size_in_bytes": 266600,
+        "sha256_in_prefix": "be93c5b5885c7c8c41c560ea611070cce8010b23c30a9e60d4f636c0165f12b6"
+      },
+      {
+        "_path": "etc/OpenCL/vendors/.conda_keep",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "include/ocl_icd.h",
+        "path_type": "hardlink",
+        "sha256": "99411df5a6198d52b62e351783744a552cc4595448a31ff8a888d30190e6b50b",
+        "size_in_bytes": 57902,
+        "sha256_in_prefix": "99411df5a6198d52b62e351783744a552cc4595448a31ff8a888d30190e6b50b"
+      },
+      {
+        "_path": "lib/libOpenCL.so",
+        "path_type": "softlink",
+        "sha256": "c8c3082d6113c0c530e64a3b7b897b05970916c76efbd401f51c4306461bd367",
+        "size_in_bytes": 277928
+      },
+      {
+        "_path": "lib/libOpenCL.so.1",
+        "path_type": "softlink",
+        "sha256": "c8c3082d6113c0c530e64a3b7b897b05970916c76efbd401f51c4306461bd367",
+        "size_in_bytes": 277928
+      },
+      {
+        "_path": "lib/libOpenCL.so.1.0.0",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/ocl-icd_1743700184160/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "c8c3082d6113c0c530e64a3b7b897b05970916c76efbd401f51c4306461bd367",
+        "size_in_bytes": 277928,
+        "sha256_in_prefix": "67ee7230117e0af14c8f28d4d8f8dcc253e33e6cc804848e2ec95bc104c86310"
+      },
+      {
+        "_path": "lib/pkgconfig/OpenCL.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/ocl-icd_1743700184160/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "5f0f78c1d7a4ac214774ffcc308fc8f63c2e02b741bba6c2f4e5559bd040da09",
+        "size_in_bytes": 497,
+        "sha256_in_prefix": "e1b6aeae2653c63db8c12719383dbf9e329b70af63ed14939b9475d6d1b9edc1"
+      },
+      {
+        "_path": "lib/pkgconfig/ocl-icd.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/ocl-icd_1743700184160/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "ceb94368a43f3cc23ada9eec1cdc1597389f4b5e4e24ce0184d424e043b03284",
+        "size_in_bytes": 516,
+        "sha256_in_prefix": "a69aced609d9896ab9425487a7d55276a789e280314a4bb5551daa573ea20c85"
+      },
+      {
+        "_path": "share/doc/ocl-icd/examples/ocl_icd_bindings.c",
+        "path_type": "hardlink",
+        "sha256": "c5710dc8d196799ef33836dc091e543b99da55340f1d8eccf23f17553dc72fca",
+        "size_in_bytes": 8813,
+        "sha256_in_prefix": "c5710dc8d196799ef33836dc091e543b99da55340f1d8eccf23f17553dc72fca"
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/ocl-icd-2.3.3-hb9d3cd8_0",
+    "type": 1
+  }
+}

@@ -4,6 +4,7 @@ import asyncio
 import concurrent.futures as futures
 import dataclasses
 import logging
+import os
 from typing import Protocol
 
 from etils import epath
@@ -18,7 +19,12 @@ import openpi.training.utils as training_utils
 
 
 def initialize_checkpoint_dir(
-    checkpoint_dir: epath.Path | str, *, keep_period: int | None, overwrite: bool, resume: bool
+    checkpoint_dir: epath.Path | str,
+    *,
+    max_to_keep: int | None,
+    keep_period: int | None,
+    overwrite: bool,
+    resume: bool,
 ) -> tuple[ocp.CheckpointManager, bool]:
     checkpoint_dir = epath.Path(checkpoint_dir).resolve()
     resuming = False
@@ -36,19 +42,30 @@ def initialize_checkpoint_dir(
             )
 
     checkpoint_dir.mkdir(parents=True, exist_ok=True)
+    _cleanup_incomplete_checkpoints(checkpoint_dir)
+
+    enable_async_checkpointing = os.environ.get("OPENPI_ASYNC_CHECKPOINTING", "0") == "1"
+    save_concurrent_gb = _get_save_concurrent_gb()
+    logging.info(
+        "Checkpoint settings: async=%s, use_ocdbt=%s, save_concurrent_gb=%s",
+        enable_async_checkpointing,
+        False,
+        save_concurrent_gb,
+    )
 
     mngr = ocp.CheckpointManager(
         checkpoint_dir,
         item_handlers={
             "assets": CallbackHandler(),
-            "train_state": ocp.PyTreeCheckpointHandler(),
-            "params": ocp.PyTreeCheckpointHandler(),
+            "train_state": ocp.PyTreeCheckpointHandler(use_ocdbt=False, save_concurrent_gb=save_concurrent_gb),
+            "params": ocp.PyTreeCheckpointHandler(use_ocdbt=False, save_concurrent_gb=save_concurrent_gb),
         },
         options=ocp.CheckpointManagerOptions(
-            max_to_keep=1,
+            max_to_keep=max_to_keep,
             keep_period=keep_period,
             create=False,
-            async_options=ocp.AsyncOptions(timeout_secs=7200),
+            enable_async_checkpointing=enable_async_checkpointing,
+            async_options=ocp.AsyncOptions(timeout_secs=7200) if enable_async_checkpointing else None,
         ),
     )
 
@@ -83,7 +100,10 @@ def save_state(
         "train_state": train_state,
         "params": {"params": params},
     }
+    logging.info("Starting checkpoint save for step %s", step)
     checkpoint_manager.save(step, items)
+    checkpoint_manager.wait_until_finished()
+    logging.info("Finished checkpoint save for step %s", step)
 
 
 def restore_state(
@@ -140,6 +160,31 @@ class CallbackSave(ocp.args.CheckpointArgs):
 
 @ocp.args.register_with_handler(CallbackHandler, for_restore=True)
 class CallbackRestore(ocp.args.CheckpointArgs): ...
+
+
+def _get_save_concurrent_gb() -> int:
+    # 1-2 GiB can be too small for large parameter shards, while 4 GiB can push
+    # host-memory usage high enough that the process gets OOM-killed during
+    # checkpointing. 3 GiB is a safer default for larger LoRA runs.
+    value = os.environ.get("OPENPI_CHECKPOINT_SAVE_CONCURRENT_GB", "3")
+    try:
+        parsed = int(value)
+    except ValueError as e:
+        raise ValueError(f"OPENPI_CHECKPOINT_SAVE_CONCURRENT_GB must be an integer, got {value!r}.") from e
+    if parsed < 1:
+        raise ValueError(f"OPENPI_CHECKPOINT_SAVE_CONCURRENT_GB must be >= 1, got {parsed}.")
+    return parsed
+
+
+def _cleanup_incomplete_checkpoints(checkpoint_dir: epath.Path) -> None:
+    for path in checkpoint_dir.iterdir():
+        if ".orbax-checkpoint-tmp-" not in path.name:
+            continue
+        if path.is_dir():
+            path.rmtree()
+        else:
+            path.unlink()
+        logging.warning("Removed stale Orbax temporary checkpoint path: %s", path)
 
 
 def _split_params(state: training_utils.TrainState) -> tuple[training_utils.TrainState, at.Params]:

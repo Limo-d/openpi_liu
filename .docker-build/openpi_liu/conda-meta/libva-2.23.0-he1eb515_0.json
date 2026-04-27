@@ -1,0 +1,510 @@
+{
+  "name": "libva",
+  "version": "2.23.0",
+  "build": "he1eb515_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libva-2.23.0-he1eb515_0.conda",
+  "md5": "25813fe38b3e541fc40007592f12bae5",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libva-2.23.0-he1eb515_0.conda",
+  "sha256": "255c7d00b54e26f19fad9340db080716bced1d8539606e2b8396c57abd40007c",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libdrm >=2.4.125,<2.5.0a0",
+    "libegl >=1.7.0,<2.0a0",
+    "libgcc >=14",
+    "libgl >=1.7.0,<2.0a0",
+    "libglx >=1.7.0,<2.0a0",
+    "libxcb >=1.17.0,<2.0a0",
+    "wayland >=1.24.0,<2.0a0",
+    "wayland-protocols",
+    "xorg-libx11 >=1.8.12,<2.0a0",
+    "xorg-libxext >=1.3.6,<2.0a0",
+    "xorg-libxfixes >=6.0.2,<7.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1765652453000,
+  "size": 221308,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/libva-2.23.0-he1eb515_0.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/libva-2.23.0-he1eb515_0",
+  "files": [
+    "include/va/va.h",
+    "include/va/va_backend.h",
+    "include/va/va_backend_glx.h",
+    "include/va/va_backend_prot.h",
+    "include/va/va_backend_vpp.h",
+    "include/va/va_backend_wayland.h",
+    "include/va/va_compat.h",
+    "include/va/va_dec_av1.h",
+    "include/va/va_dec_hevc.h",
+    "include/va/va_dec_jpeg.h",
+    "include/va/va_dec_vp8.h",
+    "include/va/va_dec_vp9.h",
+    "include/va/va_dec_vvc.h",
+    "include/va/va_dri2.h",
+    "include/va/va_dri3.h",
+    "include/va/va_dricommon.h",
+    "include/va/va_drm.h",
+    "include/va/va_drmcommon.h",
+    "include/va/va_egl.h",
+    "include/va/va_enc_av1.h",
+    "include/va/va_enc_h264.h",
+    "include/va/va_enc_hevc.h",
+    "include/va/va_enc_jpeg.h",
+    "include/va/va_enc_mpeg2.h",
+    "include/va/va_enc_vp8.h",
+    "include/va/va_enc_vp9.h",
+    "include/va/va_fei.h",
+    "include/va/va_fei_h264.h",
+    "include/va/va_fei_hevc.h",
+    "include/va/va_glx.h",
+    "include/va/va_prot.h",
+    "include/va/va_str.h",
+    "include/va/va_tpi.h",
+    "include/va/va_trace.h",
+    "include/va/va_version.h",
+    "include/va/va_vpp.h",
+    "include/va/va_wayland.h",
+    "include/va/va_x11.h",
+    "lib/libva-drm.so",
+    "lib/libva-drm.so.2",
+    "lib/libva-drm.so.2.2300.0",
+    "lib/libva-glx.so",
+    "lib/libva-glx.so.2",
+    "lib/libva-glx.so.2.2300.0",
+    "lib/libva-wayland.so",
+    "lib/libva-wayland.so.2",
+    "lib/libva-wayland.so.2.2300.0",
+    "lib/libva-x11.so",
+    "lib/libva-x11.so.2",
+    "lib/libva-x11.so.2.2300.0",
+    "lib/libva.so",
+    "lib/libva.so.2",
+    "lib/libva.so.2.2300.0",
+    "lib/pkgconfig/libva-drm.pc",
+    "lib/pkgconfig/libva-glx.pc",
+    "lib/pkgconfig/libva-wayland.pc",
+    "lib/pkgconfig/libva-x11.pc",
+    "lib/pkgconfig/libva.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/va/va.h",
+        "path_type": "hardlink",
+        "sha256": "4d3771e3dd53733e3d40fe74109a83487ebe78f78274bc747b5afa8a9b190cc0",
+        "size_in_bytes": 218949,
+        "sha256_in_prefix": "4d3771e3dd53733e3d40fe74109a83487ebe78f78274bc747b5afa8a9b190cc0"
+      },
+      {
+        "_path": "include/va/va_backend.h",
+        "path_type": "hardlink",
+        "sha256": "86c7395bd32cd5e77851f8c39f67da786c933e2ef41d1a30c949f668abc9d9d3",
+        "size_in_bytes": 21761,
+        "sha256_in_prefix": "86c7395bd32cd5e77851f8c39f67da786c933e2ef41d1a30c949f668abc9d9d3"
+      },
+      {
+        "_path": "include/va/va_backend_glx.h",
+        "path_type": "hardlink",
+        "sha256": "f783f4f23450d9b8f4e1a3b126a6c98e1bc412dd7dfcce142958f6ab0b3a6706",
+        "size_in_bytes": 2035,
+        "sha256_in_prefix": "f783f4f23450d9b8f4e1a3b126a6c98e1bc412dd7dfcce142958f6ab0b3a6706"
+      },
+      {
+        "_path": "include/va/va_backend_prot.h",
+        "path_type": "hardlink",
+        "sha256": "8d7ae3ced06c471dda1da0659a1e8cc36dbada4a74e91b4ebc30f543d98191bd",
+        "size_in_bytes": 2355,
+        "sha256_in_prefix": "8d7ae3ced06c471dda1da0659a1e8cc36dbada4a74e91b4ebc30f543d98191bd"
+      },
+      {
+        "_path": "include/va/va_backend_vpp.h",
+        "path_type": "hardlink",
+        "sha256": "c2abf2b69e82bc5b267a5937b0c9274acb3f0c46a11ef0a935ecd01e78b18f56",
+        "size_in_bytes": 2300,
+        "sha256_in_prefix": "c2abf2b69e82bc5b267a5937b0c9274acb3f0c46a11ef0a935ecd01e78b18f56"
+      },
+      {
+        "_path": "include/va/va_backend_wayland.h",
+        "path_type": "hardlink",
+        "sha256": "6f25642892e12f63b64312c7b340f635be3857d0ef0c26ba779a7f9e2cf8aafb",
+        "size_in_bytes": 2770,
+        "sha256_in_prefix": "6f25642892e12f63b64312c7b340f635be3857d0ef0c26ba779a7f9e2cf8aafb"
+      },
+      {
+        "_path": "include/va/va_compat.h",
+        "path_type": "hardlink",
+        "sha256": "b3ae37a62e910f32b4ce43ace596e0a280e8aa60c9426e24c17e29c1d8c24197",
+        "size_in_bytes": 4067,
+        "sha256_in_prefix": "b3ae37a62e910f32b4ce43ace596e0a280e8aa60c9426e24c17e29c1d8c24197"
+      },
+      {
+        "_path": "include/va/va_dec_av1.h",
+        "path_type": "hardlink",
+        "sha256": "fba81be5acc10046c25e5b5cef9fe97d98ecf7d441b9bdc214e7451d84a1a1e4",
+        "size_in_bytes": 27303,
+        "sha256_in_prefix": "fba81be5acc10046c25e5b5cef9fe97d98ecf7d441b9bdc214e7451d84a1a1e4"
+      },
+      {
+        "_path": "include/va/va_dec_hevc.h",
+        "path_type": "hardlink",
+        "sha256": "3d8d3b6d1f4ec9ca055769579164352cded8987dfc7c9c5339af88fced45a6f3",
+        "size_in_bytes": 27597,
+        "sha256_in_prefix": "3d8d3b6d1f4ec9ca055769579164352cded8987dfc7c9c5339af88fced45a6f3"
+      },
+      {
+        "_path": "include/va/va_dec_jpeg.h",
+        "path_type": "hardlink",
+        "sha256": "abdf2ec902267cf96b62b98ef6e11482eacfed548d793fdda2ee1dd7542520f9",
+        "size_in_bytes": 5609,
+        "sha256_in_prefix": "abdf2ec902267cf96b62b98ef6e11482eacfed548d793fdda2ee1dd7542520f9"
+      },
+      {
+        "_path": "include/va/va_dec_vp8.h",
+        "path_type": "hardlink",
+        "sha256": "8ee23275302a9584901ea6dd9f958b10a3119514c92730df3195764d81d80296",
+        "size_in_bytes": 8783,
+        "sha256_in_prefix": "8ee23275302a9584901ea6dd9f958b10a3119514c92730df3195764d81d80296"
+      },
+      {
+        "_path": "include/va/va_dec_vp9.h",
+        "path_type": "hardlink",
+        "sha256": "7e66bb433e6f4a50753fdcb2da937ed20426f87901b2c78ee8b8baf827786f3d",
+        "size_in_bytes": 12130,
+        "sha256_in_prefix": "7e66bb433e6f4a50753fdcb2da937ed20426f87901b2c78ee8b8baf827786f3d"
+      },
+      {
+        "_path": "include/va/va_dec_vvc.h",
+        "path_type": "hardlink",
+        "sha256": "f7072a0535b51afddd1af9f2b97a15ced66a0f7d61c9ed19593a81c7cfdd68ac",
+        "size_in_bytes": 35773,
+        "sha256_in_prefix": "f7072a0535b51afddd1af9f2b97a15ced66a0f7d61c9ed19593a81c7cfdd68ac"
+      },
+      {
+        "_path": "include/va/va_dri2.h",
+        "path_type": "hardlink",
+        "sha256": "7dcd333f073827883b60a71f2084b4bb77a509de69acf98f3808a1cc90980e19",
+        "size_in_bytes": 2888,
+        "sha256_in_prefix": "7dcd333f073827883b60a71f2084b4bb77a509de69acf98f3808a1cc90980e19"
+      },
+      {
+        "_path": "include/va/va_dri3.h",
+        "path_type": "hardlink",
+        "sha256": "454e2c61e006cf43ae6eb49a53f52c70119f48e67e589409e89cfabb7eb854d5",
+        "size_in_bytes": 1844,
+        "sha256_in_prefix": "454e2c61e006cf43ae6eb49a53f52c70119f48e67e589409e89cfabb7eb854d5"
+      },
+      {
+        "_path": "include/va/va_dricommon.h",
+        "path_type": "hardlink",
+        "sha256": "aae936d116751be843e80d92421c1750b0ef33ac892e19d5173ae5d85a791427",
+        "size_in_bytes": 3166,
+        "sha256_in_prefix": "aae936d116751be843e80d92421c1750b0ef33ac892e19d5173ae5d85a791427"
+      },
+      {
+        "_path": "include/va/va_drm.h",
+        "path_type": "hardlink",
+        "sha256": "73cf45f9fa2c36454378cbf92607d3205dcfa8747ce4578a85ee1b40954c7698",
+        "size_in_bytes": 1774,
+        "sha256_in_prefix": "73cf45f9fa2c36454378cbf92607d3205dcfa8747ce4578a85ee1b40954c7698"
+      },
+      {
+        "_path": "include/va/va_drmcommon.h",
+        "path_type": "hardlink",
+        "sha256": "a71b5899f36f33bdccf540cc8663b335057ef5daa123e2b2af11f783d76dfc27",
+        "size_in_bytes": 9237,
+        "sha256_in_prefix": "a71b5899f36f33bdccf540cc8663b335057ef5daa123e2b2af11f783d76dfc27"
+      },
+      {
+        "_path": "include/va/va_egl.h",
+        "path_type": "hardlink",
+        "sha256": "9aca64c0c139355da196b58d50fe6ab6d7850286fdf0381cf0b51ab1a994357b",
+        "size_in_bytes": 1326,
+        "sha256_in_prefix": "9aca64c0c139355da196b58d50fe6ab6d7850286fdf0381cf0b51ab1a994357b"
+      },
+      {
+        "_path": "include/va/va_enc_av1.h",
+        "path_type": "hardlink",
+        "sha256": "e0551e93c4b0799fe9f55586a8ad21ec0e7b907bd45a6ab21e535192f40a66fa",
+        "size_in_bytes": 41167,
+        "sha256_in_prefix": "e0551e93c4b0799fe9f55586a8ad21ec0e7b907bd45a6ab21e535192f40a66fa"
+      },
+      {
+        "_path": "include/va/va_enc_h264.h",
+        "path_type": "hardlink",
+        "sha256": "2474cc028a8e77d17cb46c825c1688f749ce09f4bf18efc15aae7e77045814e5",
+        "size_in_bytes": 26086,
+        "sha256_in_prefix": "2474cc028a8e77d17cb46c825c1688f749ce09f4bf18efc15aae7e77045814e5"
+      },
+      {
+        "_path": "include/va/va_enc_hevc.h",
+        "path_type": "hardlink",
+        "sha256": "2264e100efce0246c27eca53fad5298d9f744465e0fb7168b6b62f38a7e345af",
+        "size_in_bytes": 40014,
+        "sha256_in_prefix": "2264e100efce0246c27eca53fad5298d9f744465e0fb7168b6b62f38a7e345af"
+      },
+      {
+        "_path": "include/va/va_enc_jpeg.h",
+        "path_type": "hardlink",
+        "sha256": "5e864e285352bffa2a9de26d61064f501af0bdce984ee7fa616a119eeccec7c3",
+        "size_in_bytes": 4979,
+        "sha256_in_prefix": "5e864e285352bffa2a9de26d61064f501af0bdce984ee7fa616a119eeccec7c3"
+      },
+      {
+        "_path": "include/va/va_enc_mpeg2.h",
+        "path_type": "hardlink",
+        "sha256": "4aebd65137ef7089560bf82a68a15a7a2530fce1f0eae185a0f219539e5b246f",
+        "size_in_bytes": 11231,
+        "sha256_in_prefix": "4aebd65137ef7089560bf82a68a15a7a2530fce1f0eae185a0f219539e5b246f"
+      },
+      {
+        "_path": "include/va/va_enc_vp8.h",
+        "path_type": "hardlink",
+        "sha256": "020fb8f4891875b8226e606537d20ce143e6151bccfc8f827bad8cadba4778cd",
+        "size_in_bytes": 12689,
+        "sha256_in_prefix": "020fb8f4891875b8226e606537d20ce143e6151bccfc8f827bad8cadba4778cd"
+      },
+      {
+        "_path": "include/va/va_enc_vp9.h",
+        "path_type": "hardlink",
+        "sha256": "06d59eb41ad254caa1d19946f561da683eaa056bcaa79cb8ed3984882750b63c",
+        "size_in_bytes": 24644,
+        "sha256_in_prefix": "06d59eb41ad254caa1d19946f561da683eaa056bcaa79cb8ed3984882750b63c"
+      },
+      {
+        "_path": "include/va/va_fei.h",
+        "path_type": "hardlink",
+        "sha256": "02e3596b0902dcc5d82109e7464ab22be479cde4f5820173d2ba0ed00fdc10cf",
+        "size_in_bytes": 6952,
+        "sha256_in_prefix": "02e3596b0902dcc5d82109e7464ab22be479cde4f5820173d2ba0ed00fdc10cf"
+      },
+      {
+        "_path": "include/va/va_fei_h264.h",
+        "path_type": "hardlink",
+        "sha256": "c0503249a26e9bb8971fbbfed15da6baeb559ef19cf38dc80b094abccb7c7238",
+        "size_in_bytes": 22798,
+        "sha256_in_prefix": "c0503249a26e9bb8971fbbfed15da6baeb559ef19cf38dc80b094abccb7c7238"
+      },
+      {
+        "_path": "include/va/va_fei_hevc.h",
+        "path_type": "hardlink",
+        "sha256": "28d64fccb741501fa8d20724587a287996477e3289aedec880458a56ce12170d",
+        "size_in_bytes": 11433,
+        "sha256_in_prefix": "28d64fccb741501fa8d20724587a287996477e3289aedec880458a56ce12170d"
+      },
+      {
+        "_path": "include/va/va_glx.h",
+        "path_type": "hardlink",
+        "sha256": "8e357a428039379347e13f158a9d186fb99f8494b10fdfdf610719ae7b748805",
+        "size_in_bytes": 3357,
+        "sha256_in_prefix": "8e357a428039379347e13f158a9d186fb99f8494b10fdfdf610719ae7b748805"
+      },
+      {
+        "_path": "include/va/va_prot.h",
+        "path_type": "hardlink",
+        "sha256": "bbb40458abc5cad320e49d0458edb0c8eda6f909a7529ad4758ae6d2673d0823",
+        "size_in_bytes": 22876,
+        "sha256_in_prefix": "bbb40458abc5cad320e49d0458edb0c8eda6f909a7529ad4758ae6d2673d0823"
+      },
+      {
+        "_path": "include/va/va_str.h",
+        "path_type": "hardlink",
+        "sha256": "9d2f5b9ea4f41da38cbe9575bef1f59deb920d7f6736a0843f7e712d20cbf058",
+        "size_in_bytes": 1603,
+        "sha256_in_prefix": "9d2f5b9ea4f41da38cbe9575bef1f59deb920d7f6736a0843f7e712d20cbf058"
+      },
+      {
+        "_path": "include/va/va_tpi.h",
+        "path_type": "hardlink",
+        "sha256": "94d6b6393530277baae52e06323f30a582a5cb068bdfa5f1a0ae6c5c215f9b29",
+        "size_in_bytes": 1302,
+        "sha256_in_prefix": "94d6b6393530277baae52e06323f30a582a5cb068bdfa5f1a0ae6c5c215f9b29"
+      },
+      {
+        "_path": "include/va/va_trace.h",
+        "path_type": "hardlink",
+        "sha256": "b553e5cbbeedcf88480ccc4e89c60118f043590e13103e4f1753d71dd9b7c414",
+        "size_in_bytes": 17035,
+        "sha256_in_prefix": "b553e5cbbeedcf88480ccc4e89c60118f043590e13103e4f1753d71dd9b7c414"
+      },
+      {
+        "_path": "include/va/va_version.h",
+        "path_type": "hardlink",
+        "sha256": "0bba776bd8ffc7a87f6cbf2effe252020cabe802a4cff3e32dc63313bb06958f",
+        "size_in_bytes": 2658,
+        "sha256_in_prefix": "0bba776bd8ffc7a87f6cbf2effe252020cabe802a4cff3e32dc63313bb06958f"
+      },
+      {
+        "_path": "include/va/va_vpp.h",
+        "path_type": "hardlink",
+        "sha256": "fc0fba91ca25c9eca256b9ab419b1ece395aa9beb5bb92c3e53cfff577363888",
+        "size_in_bytes": 65619,
+        "sha256_in_prefix": "fc0fba91ca25c9eca256b9ab419b1ece395aa9beb5bb92c3e53cfff577363888"
+      },
+      {
+        "_path": "include/va/va_wayland.h",
+        "path_type": "hardlink",
+        "sha256": "a055b197a0803993063d84e4383f5bb8f9593753301c953210212f06ff9383a2",
+        "size_in_bytes": 4256,
+        "sha256_in_prefix": "a055b197a0803993063d84e4383f5bb8f9593753301c953210212f06ff9383a2"
+      },
+      {
+        "_path": "include/va/va_x11.h",
+        "path_type": "hardlink",
+        "sha256": "b8a6dac505ef5fa8772308ba51c7956b2813cbaa244c68379f4e880b80379de5",
+        "size_in_bytes": 2189,
+        "sha256_in_prefix": "b8a6dac505ef5fa8772308ba51c7956b2813cbaa244c68379f4e880b80379de5"
+      },
+      {
+        "_path": "lib/libva-drm.so",
+        "path_type": "softlink",
+        "sha256": "e933d23667677999fc62921335166b848284ed519ce7f7975a91714fa1c07333",
+        "size_in_bytes": 16688
+      },
+      {
+        "_path": "lib/libva-drm.so.2",
+        "path_type": "softlink",
+        "sha256": "e933d23667677999fc62921335166b848284ed519ce7f7975a91714fa1c07333",
+        "size_in_bytes": 16688
+      },
+      {
+        "_path": "lib/libva-drm.so.2.2300.0",
+        "path_type": "hardlink",
+        "sha256": "e933d23667677999fc62921335166b848284ed519ce7f7975a91714fa1c07333",
+        "size_in_bytes": 16688,
+        "sha256_in_prefix": "e933d23667677999fc62921335166b848284ed519ce7f7975a91714fa1c07333"
+      },
+      {
+        "_path": "lib/libva-glx.so",
+        "path_type": "softlink",
+        "sha256": "29f85448375547dd3856cc1dd5a8f2c27f9a2cd8f9dae69c116c7724ef278dc8",
+        "size_in_bytes": 27040
+      },
+      {
+        "_path": "lib/libva-glx.so.2",
+        "path_type": "softlink",
+        "sha256": "29f85448375547dd3856cc1dd5a8f2c27f9a2cd8f9dae69c116c7724ef278dc8",
+        "size_in_bytes": 27040
+      },
+      {
+        "_path": "lib/libva-glx.so.2.2300.0",
+        "path_type": "hardlink",
+        "sha256": "29f85448375547dd3856cc1dd5a8f2c27f9a2cd8f9dae69c116c7724ef278dc8",
+        "size_in_bytes": 27040,
+        "sha256_in_prefix": "29f85448375547dd3856cc1dd5a8f2c27f9a2cd8f9dae69c116c7724ef278dc8"
+      },
+      {
+        "_path": "lib/libva-wayland.so",
+        "path_type": "softlink",
+        "sha256": "a4b6f39bb5754cf3814b1e75d5047792838f59d2f9a351bc9a90d3d9a1caa21d",
+        "size_in_bytes": 36352
+      },
+      {
+        "_path": "lib/libva-wayland.so.2",
+        "path_type": "softlink",
+        "sha256": "a4b6f39bb5754cf3814b1e75d5047792838f59d2f9a351bc9a90d3d9a1caa21d",
+        "size_in_bytes": 36352
+      },
+      {
+        "_path": "lib/libva-wayland.so.2.2300.0",
+        "path_type": "hardlink",
+        "sha256": "a4b6f39bb5754cf3814b1e75d5047792838f59d2f9a351bc9a90d3d9a1caa21d",
+        "size_in_bytes": 36352,
+        "sha256_in_prefix": "a4b6f39bb5754cf3814b1e75d5047792838f59d2f9a351bc9a90d3d9a1caa21d"
+      },
+      {
+        "_path": "lib/libva-x11.so",
+        "path_type": "softlink",
+        "sha256": "c869064fb61edde187c9234c9c5b904a0180dba9044a620420d10b309cd8c2da",
+        "size_in_bytes": 27944
+      },
+      {
+        "_path": "lib/libva-x11.so.2",
+        "path_type": "softlink",
+        "sha256": "c869064fb61edde187c9234c9c5b904a0180dba9044a620420d10b309cd8c2da",
+        "size_in_bytes": 27944
+      },
+      {
+        "_path": "lib/libva-x11.so.2.2300.0",
+        "path_type": "hardlink",
+        "sha256": "c869064fb61edde187c9234c9c5b904a0180dba9044a620420d10b309cd8c2da",
+        "size_in_bytes": 27944,
+        "sha256_in_prefix": "c869064fb61edde187c9234c9c5b904a0180dba9044a620420d10b309cd8c2da"
+      },
+      {
+        "_path": "lib/libva.so",
+        "path_type": "softlink",
+        "sha256": "dc76743d7a32a9ebfb31180ea718411117edb2cf13bba1c896f6bad5b9250fbf",
+        "size_in_bytes": 242744
+      },
+      {
+        "_path": "lib/libva.so.2",
+        "path_type": "softlink",
+        "sha256": "dc76743d7a32a9ebfb31180ea718411117edb2cf13bba1c896f6bad5b9250fbf",
+        "size_in_bytes": 242744
+      },
+      {
+        "_path": "lib/libva.so.2.2300.0",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libva_1765652262964/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "dc76743d7a32a9ebfb31180ea718411117edb2cf13bba1c896f6bad5b9250fbf",
+        "size_in_bytes": 242744,
+        "sha256_in_prefix": "c7c6210926d6cca4aac9d247d3fee4b28aed74511095079934dc62c36f4a9378"
+      },
+      {
+        "_path": "lib/pkgconfig/libva-drm.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libva_1765652262964/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "13de5dcc2f39485acd5bfd703c5f11afc65bdbbba15a7d8ca246e7512f186038",
+        "size_in_bytes": 527,
+        "sha256_in_prefix": "4d8909b9195932c12540e6154c550eef6cd3b01214bad876a6f4ff040da9eec5"
+      },
+      {
+        "_path": "lib/pkgconfig/libva-glx.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libva_1765652262964/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a41b621493bb84f5686f7006e1dcc8985a6bdb5630e7cf8036397e9346a9e5ee",
+        "size_in_bytes": 527,
+        "sha256_in_prefix": "1c183a3d1ea9a06f430048d5e9d2266504073515a6a9292cd64b8e59905dcf66"
+      },
+      {
+        "_path": "lib/pkgconfig/libva-wayland.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libva_1765652262964/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a20b121572b63de513432ff8cf1ffe8d2e924879e1018a70ddf0c2156b9d3a57",
+        "size_in_bytes": 559,
+        "sha256_in_prefix": "b69be9e665504ff1ebb5f6a1f21f76430913ded818f8f81b5eec2c2f5ed41be4"
+      },
+      {
+        "_path": "lib/pkgconfig/libva-x11.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libva_1765652262964/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "32a07b0a7b3085e8ea77c992cc2b8edc98b29764217563dbb69a9efc70520a01",
+        "size_in_bytes": 527,
+        "sha256_in_prefix": "c17c2a4812c197d9390fb7d90048a9d6615a3a51e6f727e8096e5a7c6c291af8"
+      },
+      {
+        "_path": "lib/pkgconfig/libva.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/libva_1765652262964/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "aafe35b02827ec56a5e7126bfd00c87e18e58807a49d7b0a08c6907d843d6f22",
+        "size_in_bytes": 812,
+        "sha256_in_prefix": "80c9c133bd0d417c59dd3641591564c76babd6347f2fe0638707b2cb1539a21e"
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/libva-2.23.0-he1eb515_0",
+    "type": 1
+  }
+}

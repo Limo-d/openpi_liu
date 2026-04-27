@@ -1,0 +1,45 @@
+{
+  "name": "libopenvino-auto-plugin",
+  "version": "2024.4.0",
+  "build": "h4d9b6c2_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libopenvino-auto-plugin-2024.4.0-h4d9b6c2_2.conda",
+  "md5": "838b2db868f9ab69a7bad9c065a3362d",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libopenvino-auto-plugin-2024.4.0-h4d9b6c2_2.conda",
+  "sha256": "27b732f1ba3ae7dc8263f59e69447eebabcc76de86e2ec4c9722842a1d2f4aa8",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=13",
+    "libopenvino 2024.4.0 hac27bb2_2",
+    "libstdcxx >=13",
+    "tbb >=2021.13.0"
+  ],
+  "constrains": [],
+  "license": "",
+  "timestamp": 1729594707000,
+  "size": 237694,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-auto-plugin-2024.4.0-h4d9b6c2_2.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-auto-plugin-2024.4.0-h4d9b6c2_2",
+  "files": [
+    "lib/openvino-2024.4.0/libopenvino_auto_plugin.so"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/openvino-2024.4.0/libopenvino_auto_plugin.so",
+        "path_type": "hardlink",
+        "sha256": "58d2a661e7f4a2c289591e300745097207cd09b3682ee46e0b22975b26c28f50",
+        "size_in_bytes": 612496,
+        "sha256_in_prefix": "58d2a661e7f4a2c289591e300745097207cd09b3682ee46e0b22975b26c28f50"
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-auto-plugin-2024.4.0-h4d9b6c2_2",
+    "type": 1
+  }
+}

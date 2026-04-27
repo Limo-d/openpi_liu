@@ -1,0 +1,979 @@
+{
+  "name": "wayland-protocols",
+  "version": "1.47",
+  "build": "hd8ed1ab_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "wayland-protocols-1.47-hd8ed1ab_0.conda",
+  "md5": "7da1571f560d4ba3343f7f4c48a79c76",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/wayland-protocols-1.47-hd8ed1ab_0.conda",
+  "sha256": "9ab2c12053ea8984228dd573114ffc6d63df42c501d59fda3bf3aeb1eaa1d23e",
+  "depends": [],
+  "constrains": [],
+  "noarch": "generic",
+  "license": "MIT",
+  "package_type": "noarch_generic",
+  "timestamp": 1765821981000,
+  "size": 140476,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/wayland-protocols-1.47-hd8ed1ab_0.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/wayland-protocols-1.47-hd8ed1ab_0",
+  "files": [
+    "include/wayland-protocols/alpha-modifier-v1-enum.h",
+    "include/wayland-protocols/color-management-v1-enum.h",
+    "include/wayland-protocols/color-representation-v1-enum.h",
+    "include/wayland-protocols/commit-timing-v1-enum.h",
+    "include/wayland-protocols/content-type-v1-enum.h",
+    "include/wayland-protocols/cursor-shape-v1-enum.h",
+    "include/wayland-protocols/drm-lease-v1-enum.h",
+    "include/wayland-protocols/ext-background-effect-v1-enum.h",
+    "include/wayland-protocols/ext-data-control-v1-enum.h",
+    "include/wayland-protocols/ext-foreign-toplevel-list-v1-enum.h",
+    "include/wayland-protocols/ext-idle-notify-v1-enum.h",
+    "include/wayland-protocols/ext-image-capture-source-v1-enum.h",
+    "include/wayland-protocols/ext-image-copy-capture-v1-enum.h",
+    "include/wayland-protocols/ext-session-lock-v1-enum.h",
+    "include/wayland-protocols/ext-transient-seat-v1-enum.h",
+    "include/wayland-protocols/ext-workspace-v1-enum.h",
+    "include/wayland-protocols/fifo-v1-enum.h",
+    "include/wayland-protocols/fractional-scale-v1-enum.h",
+    "include/wayland-protocols/fullscreen-shell-unstable-v1-enum.h",
+    "include/wayland-protocols/idle-inhibit-unstable-v1-enum.h",
+    "include/wayland-protocols/input-method-unstable-v1-enum.h",
+    "include/wayland-protocols/input-timestamps-unstable-v1-enum.h",
+    "include/wayland-protocols/keyboard-shortcuts-inhibit-unstable-v1-enum.h",
+    "include/wayland-protocols/linux-dmabuf-unstable-v1-enum.h",
+    "include/wayland-protocols/linux-dmabuf-v1-enum.h",
+    "include/wayland-protocols/linux-drm-syncobj-v1-enum.h",
+    "include/wayland-protocols/linux-explicit-synchronization-unstable-v1-enum.h",
+    "include/wayland-protocols/pointer-constraints-unstable-v1-enum.h",
+    "include/wayland-protocols/pointer-gestures-unstable-v1-enum.h",
+    "include/wayland-protocols/pointer-warp-v1-enum.h",
+    "include/wayland-protocols/presentation-time-enum.h",
+    "include/wayland-protocols/primary-selection-unstable-v1-enum.h",
+    "include/wayland-protocols/relative-pointer-unstable-v1-enum.h",
+    "include/wayland-protocols/security-context-v1-enum.h",
+    "include/wayland-protocols/single-pixel-buffer-v1-enum.h",
+    "include/wayland-protocols/tablet-unstable-v1-enum.h",
+    "include/wayland-protocols/tablet-unstable-v2-enum.h",
+    "include/wayland-protocols/tablet-v2-enum.h",
+    "include/wayland-protocols/tearing-control-v1-enum.h",
+    "include/wayland-protocols/text-input-unstable-v1-enum.h",
+    "include/wayland-protocols/text-input-unstable-v3-enum.h",
+    "include/wayland-protocols/viewporter-enum.h",
+    "include/wayland-protocols/xdg-activation-v1-enum.h",
+    "include/wayland-protocols/xdg-decoration-unstable-v1-enum.h",
+    "include/wayland-protocols/xdg-dialog-v1-enum.h",
+    "include/wayland-protocols/xdg-foreign-unstable-v1-enum.h",
+    "include/wayland-protocols/xdg-foreign-unstable-v2-enum.h",
+    "include/wayland-protocols/xdg-output-unstable-v1-enum.h",
+    "include/wayland-protocols/xdg-shell-enum.h",
+    "include/wayland-protocols/xdg-shell-unstable-v5-enum.h",
+    "include/wayland-protocols/xdg-shell-unstable-v6-enum.h",
+    "include/wayland-protocols/xdg-system-bell-v1-enum.h",
+    "include/wayland-protocols/xdg-toplevel-drag-v1-enum.h",
+    "include/wayland-protocols/xdg-toplevel-icon-v1-enum.h",
+    "include/wayland-protocols/xdg-toplevel-tag-v1-enum.h",
+    "include/wayland-protocols/xwayland-keyboard-grab-unstable-v1-enum.h",
+    "include/wayland-protocols/xwayland-shell-v1-enum.h",
+    "include/wayland-protocols/xx-input-method-v2-enum.h",
+    "include/wayland-protocols/xx-session-management-v1-enum.h",
+    "include/wayland-protocols/xx-text-input-v3-enum.h",
+    "share/pkgconfig/wayland-protocols.pc",
+    "share/wayland-protocols/stable/linux-dmabuf/linux-dmabuf-v1.xml",
+    "share/wayland-protocols/stable/presentation-time/presentation-time.xml",
+    "share/wayland-protocols/stable/tablet/tablet-v2.xml",
+    "share/wayland-protocols/stable/viewporter/viewporter.xml",
+    "share/wayland-protocols/stable/xdg-shell/xdg-shell.xml",
+    "share/wayland-protocols/staging/alpha-modifier/alpha-modifier-v1.xml",
+    "share/wayland-protocols/staging/color-management/color-management-v1.xml",
+    "share/wayland-protocols/staging/color-representation/color-representation-v1.xml",
+    "share/wayland-protocols/staging/commit-timing/commit-timing-v1.xml",
+    "share/wayland-protocols/staging/content-type/content-type-v1.xml",
+    "share/wayland-protocols/staging/cursor-shape/cursor-shape-v1.xml",
+    "share/wayland-protocols/staging/drm-lease/drm-lease-v1.xml",
+    "share/wayland-protocols/staging/ext-background-effect/ext-background-effect-v1.xml",
+    "share/wayland-protocols/staging/ext-data-control/ext-data-control-v1.xml",
+    "share/wayland-protocols/staging/ext-foreign-toplevel-list/ext-foreign-toplevel-list-v1.xml",
+    "share/wayland-protocols/staging/ext-idle-notify/ext-idle-notify-v1.xml",
+    "share/wayland-protocols/staging/ext-image-capture-source/ext-image-capture-source-v1.xml",
+    "share/wayland-protocols/staging/ext-image-copy-capture/ext-image-copy-capture-v1.xml",
+    "share/wayland-protocols/staging/ext-session-lock/ext-session-lock-v1.xml",
+    "share/wayland-protocols/staging/ext-transient-seat/ext-transient-seat-v1.xml",
+    "share/wayland-protocols/staging/ext-workspace/ext-workspace-v1.xml",
+    "share/wayland-protocols/staging/fifo/fifo-v1.xml",
+    "share/wayland-protocols/staging/fractional-scale/fractional-scale-v1.xml",
+    "share/wayland-protocols/staging/linux-drm-syncobj/linux-drm-syncobj-v1.xml",
+    "share/wayland-protocols/staging/pointer-warp/pointer-warp-v1.xml",
+    "share/wayland-protocols/staging/security-context/security-context-v1.xml",
+    "share/wayland-protocols/staging/single-pixel-buffer/single-pixel-buffer-v1.xml",
+    "share/wayland-protocols/staging/tearing-control/tearing-control-v1.xml",
+    "share/wayland-protocols/staging/xdg-activation/xdg-activation-v1.xml",
+    "share/wayland-protocols/staging/xdg-dialog/xdg-dialog-v1.xml",
+    "share/wayland-protocols/staging/xdg-system-bell/xdg-system-bell-v1.xml",
+    "share/wayland-protocols/staging/xdg-toplevel-drag/xdg-toplevel-drag-v1.xml",
+    "share/wayland-protocols/staging/xdg-toplevel-icon/xdg-toplevel-icon-v1.xml",
+    "share/wayland-protocols/staging/xdg-toplevel-tag/xdg-toplevel-tag-v1.xml",
+    "share/wayland-protocols/staging/xwayland-shell/xwayland-shell-v1.xml",
+    "share/wayland-protocols/unstable/fullscreen-shell/fullscreen-shell-unstable-v1.xml",
+    "share/wayland-protocols/unstable/idle-inhibit/idle-inhibit-unstable-v1.xml",
+    "share/wayland-protocols/unstable/input-method/input-method-unstable-v1.xml",
+    "share/wayland-protocols/unstable/input-timestamps/input-timestamps-unstable-v1.xml",
+    "share/wayland-protocols/unstable/keyboard-shortcuts-inhibit/keyboard-shortcuts-inhibit-unstable-v1.xml",
+    "share/wayland-protocols/unstable/linux-dmabuf/linux-dmabuf-unstable-v1.xml",
+    "share/wayland-protocols/unstable/linux-explicit-synchronization/linux-explicit-synchronization-unstable-v1.xml",
+    "share/wayland-protocols/unstable/pointer-constraints/pointer-constraints-unstable-v1.xml",
+    "share/wayland-protocols/unstable/pointer-gestures/pointer-gestures-unstable-v1.xml",
+    "share/wayland-protocols/unstable/primary-selection/primary-selection-unstable-v1.xml",
+    "share/wayland-protocols/unstable/relative-pointer/relative-pointer-unstable-v1.xml",
+    "share/wayland-protocols/unstable/tablet/tablet-unstable-v1.xml",
+    "share/wayland-protocols/unstable/tablet/tablet-unstable-v2.xml",
+    "share/wayland-protocols/unstable/text-input/text-input-unstable-v1.xml",
+    "share/wayland-protocols/unstable/text-input/text-input-unstable-v3.xml",
+    "share/wayland-protocols/unstable/xdg-decoration/xdg-decoration-unstable-v1.xml",
+    "share/wayland-protocols/unstable/xdg-foreign/xdg-foreign-unstable-v1.xml",
+    "share/wayland-protocols/unstable/xdg-foreign/xdg-foreign-unstable-v2.xml",
+    "share/wayland-protocols/unstable/xdg-output/xdg-output-unstable-v1.xml",
+    "share/wayland-protocols/unstable/xdg-shell/xdg-shell-unstable-v5.xml",
+    "share/wayland-protocols/unstable/xdg-shell/xdg-shell-unstable-v6.xml",
+    "share/wayland-protocols/unstable/xwayland-keyboard-grab/xwayland-keyboard-grab-unstable-v1.xml"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/wayland-protocols/alpha-modifier-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "83d209e23a5d5e8503d99b367bc57b321a430f717cbab77274fbd247cc835315",
+        "size_in_bytes": 769,
+        "sha256_in_prefix": "83d209e23a5d5e8503d99b367bc57b321a430f717cbab77274fbd247cc835315"
+      },
+      {
+        "_path": "include/wayland-protocols/color-management-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "f3d1be2edd1aa0ca2a38453eb44196edc3047bde2612293a3766b5703a31629b",
+        "size_in_bytes": 16356,
+        "sha256_in_prefix": "f3d1be2edd1aa0ca2a38453eb44196edc3047bde2612293a3766b5703a31629b"
+      },
+      {
+        "_path": "include/wayland-protocols/color-representation-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "fb894ad92739fda88b2396ff57917911acfb3f92bd420ea38be8b7ae559464cf",
+        "size_in_bytes": 9115,
+        "sha256_in_prefix": "fb894ad92739fda88b2396ff57917911acfb3f92bd420ea38be8b7ae559464cf"
+      },
+      {
+        "_path": "include/wayland-protocols/commit-timing-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "a4ce5d034ed5b2d0e44e25fe7f6505aaf10477a1c12ad17232ef17d74672ec8f",
+        "size_in_bytes": 945,
+        "sha256_in_prefix": "a4ce5d034ed5b2d0e44e25fe7f6505aaf10477a1c12ad17232ef17d74672ec8f"
+      },
+      {
+        "_path": "include/wayland-protocols/content-type-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "e5f781ce750b3708be2568b95f32d52e9de5cd66040e1e2695c3aba7e5bd0a6a",
+        "size_in_bytes": 1718,
+        "sha256_in_prefix": "e5f781ce750b3708be2568b95f32d52e9de5cd66040e1e2695c3aba7e5bd0a6a"
+      },
+      {
+        "_path": "include/wayland-protocols/cursor-shape-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "df0d84af73b0ca624b7bf2f816e09ac39ed9e776e05fc0346f242c6b7a06438e",
+        "size_in_bytes": 5489,
+        "sha256_in_prefix": "df0d84af73b0ca624b7bf2f816e09ac39ed9e776e05fc0346f242c6b7a06438e"
+      },
+      {
+        "_path": "include/wayland-protocols/drm-lease-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "6158c1c62db997c3ea152c41c1bc97e0ced1c6ec4eb588b60f3cf5ae6e847552",
+        "size_in_bytes": 695,
+        "sha256_in_prefix": "6158c1c62db997c3ea152c41c1bc97e0ced1c6ec4eb588b60f3cf5ae6e847552"
+      },
+      {
+        "_path": "include/wayland-protocols/ext-background-effect-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "0f38c9b8264531bcf98762f61b14c284207cea90ca9e583e244377e3ee566a51",
+        "size_in_bytes": 1234,
+        "sha256_in_prefix": "0f38c9b8264531bcf98762f61b14c284207cea90ca9e583e244377e3ee566a51"
+      },
+      {
+        "_path": "include/wayland-protocols/ext-data-control-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "8916e3631bb2fd69d2673e421acb77e09b43396f477d140c6ff497308cd69bc5",
+        "size_in_bytes": 850,
+        "sha256_in_prefix": "8916e3631bb2fd69d2673e421acb77e09b43396f477d140c6ff497308cd69bc5"
+      },
+      {
+        "_path": "include/wayland-protocols/ext-foreign-toplevel-list-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "5aa1a764636ac351bb654dcf9dae0798daff5dacbcd0e43913be4c7b101efff3",
+        "size_in_bytes": 228,
+        "sha256_in_prefix": "5aa1a764636ac351bb654dcf9dae0798daff5dacbcd0e43913be4c7b101efff3"
+      },
+      {
+        "_path": "include/wayland-protocols/ext-idle-notify-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "05533571477a3ea0727d25df6e594b03bab5953a2adf6e7796a49cb3d7cf9579",
+        "size_in_bytes": 208,
+        "sha256_in_prefix": "05533571477a3ea0727d25df6e594b03bab5953a2adf6e7796a49cb3d7cf9579"
+      },
+      {
+        "_path": "include/wayland-protocols/ext-image-capture-source-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "eed4857dcbab29cdd1d3002ad3d75a91a7229d2e42602d37cc901b990901f6c2",
+        "size_in_bytes": 226,
+        "sha256_in_prefix": "eed4857dcbab29cdd1d3002ad3d75a91a7229d2e42602d37cc901b990901f6c2"
+      },
+      {
+        "_path": "include/wayland-protocols/ext-image-copy-capture-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "a4c010a5112dc5c91526268fb0d9faff632019eff1388f563045f70a64ad5640",
+        "size_in_bytes": 2955,
+        "sha256_in_prefix": "a4c010a5112dc5c91526268fb0d9faff632019eff1388f563045f70a64ad5640"
+      },
+      {
+        "_path": "include/wayland-protocols/ext-session-lock-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "0a1eddfcb477222430932b86a99abf3dc401892d727dadf176ae5c2f55118e11",
+        "size_in_bytes": 1543,
+        "sha256_in_prefix": "0a1eddfcb477222430932b86a99abf3dc401892d727dadf176ae5c2f55118e11"
+      },
+      {
+        "_path": "include/wayland-protocols/ext-transient-seat-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "636997aaab925c71a3feb0ac40d50a449fde591e2b5f309d8d4f169778fc728d",
+        "size_in_bytes": 214,
+        "sha256_in_prefix": "636997aaab925c71a3feb0ac40d50a449fde591e2b5f309d8d4f169778fc728d"
+      },
+      {
+        "_path": "include/wayland-protocols/ext-workspace-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "3d40f0f88fe9ca6b81a12d7fb166da6cb5db0408f0bd24203213682238fb6683",
+        "size_in_bytes": 1986,
+        "sha256_in_prefix": "3d40f0f88fe9ca6b81a12d7fb166da6cb5db0408f0bd24203213682238fb6683"
+      },
+      {
+        "_path": "include/wayland-protocols/fifo-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "40a9e44460403c43724b724105296feba0c7d89b126be32ba2cdd01b1ecbb6b1",
+        "size_in_bytes": 954,
+        "sha256_in_prefix": "40a9e44460403c43724b724105296feba0c7d89b126be32ba2cdd01b1ecbb6b1"
+      },
+      {
+        "_path": "include/wayland-protocols/fractional-scale-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "bde6b5440f7866ce7ad14903cefe8b546d0d7afd943a946d360947733e74ab38",
+        "size_in_bytes": 555,
+        "sha256_in_prefix": "bde6b5440f7866ce7ad14903cefe8b546d0d7afd943a946d360947733e74ab38"
+      },
+      {
+        "_path": "include/wayland-protocols/fullscreen-shell-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "927c4fad9676d409043566387ccd34e99b0d51f45ff26b97c8f43c8b319c1f18",
+        "size_in_bytes": 3626,
+        "sha256_in_prefix": "927c4fad9676d409043566387ccd34e99b0d51f45ff26b97c8f43c8b319c1f18"
+      },
+      {
+        "_path": "include/wayland-protocols/idle-inhibit-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "3d2b9b65cc2fdc832dad9f7fadf7b9105b2e147b4ce153ac4560ff175db6bec2",
+        "size_in_bytes": 220,
+        "sha256_in_prefix": "3d2b9b65cc2fdc832dad9f7fadf7b9105b2e147b4ce153ac4560ff175db6bec2"
+      },
+      {
+        "_path": "include/wayland-protocols/input-method-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "4c10e0c9c59b0b6409d37414fa9327a6a0247f0d3dc721a96a45b42a25c661e2",
+        "size_in_bytes": 475,
+        "sha256_in_prefix": "4c10e0c9c59b0b6409d37414fa9327a6a0247f0d3dc721a96a45b42a25c661e2"
+      },
+      {
+        "_path": "include/wayland-protocols/input-timestamps-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "7d97a1a7d4dd0597246856f68ada01cc24baa35a9ec932cc7a3853396e0a22e0",
+        "size_in_bytes": 228,
+        "sha256_in_prefix": "7d97a1a7d4dd0597246856f68ada01cc24baa35a9ec932cc7a3853396e0a22e0"
+      },
+      {
+        "_path": "include/wayland-protocols/keyboard-shortcuts-inhibit-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "acf5d31fc6b492187e422dd03f5e56f6c1315bb353ea23fb7c8d25e9a8f70bdd",
+        "size_in_bytes": 634,
+        "sha256_in_prefix": "acf5d31fc6b492187e422dd03f5e56f6c1315bb353ea23fb7c8d25e9a8f70bdd"
+      },
+      {
+        "_path": "include/wayland-protocols/linux-dmabuf-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "19cd06b60673f1168e0ba6fd12863358ef0d2cf6ecde5953d3872942b172fba4",
+        "size_in_bytes": 2092,
+        "sha256_in_prefix": "19cd06b60673f1168e0ba6fd12863358ef0d2cf6ecde5953d3872942b172fba4"
+      },
+      {
+        "_path": "include/wayland-protocols/linux-dmabuf-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "f8f5d83fc57d428799f090d6c695436672d3a7a6bac54f6343f3bb20ae8c0a53",
+        "size_in_bytes": 2074,
+        "sha256_in_prefix": "f8f5d83fc57d428799f090d6c695436672d3a7a6bac54f6343f3bb20ae8c0a53"
+      },
+      {
+        "_path": "include/wayland-protocols/linux-drm-syncobj-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "fa466ea515a0b5bd8e605294d86f11f9a7937bdf6fb857eb866bf286d8ecef5b",
+        "size_in_bytes": 1553,
+        "sha256_in_prefix": "fa466ea515a0b5bd8e605294d86f11f9a7937bdf6fb857eb866bf286d8ecef5b"
+      },
+      {
+        "_path": "include/wayland-protocols/linux-explicit-synchronization-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "ee53345e49c7f8b2020f67ddc541de22cc8b7806613d1f88ce1a8abbd667419d",
+        "size_in_bytes": 1609,
+        "sha256_in_prefix": "ee53345e49c7f8b2020f67ddc541de22cc8b7806613d1f88ce1a8abbd667419d"
+      },
+      {
+        "_path": "include/wayland-protocols/pointer-constraints-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "57d5e1a1cf02a795c011269463b6842dfe3d665f15b843e96cf626ebaf70d730",
+        "size_in_bytes": 1836,
+        "sha256_in_prefix": "57d5e1a1cf02a795c011269463b6842dfe3d665f15b843e96cf626ebaf70d730"
+      },
+      {
+        "_path": "include/wayland-protocols/pointer-gestures-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "b9d7f29e68ac8e00fe26ded58094382c8c197c828c14ee8455a4b3831503ef93",
+        "size_in_bytes": 228,
+        "sha256_in_prefix": "b9d7f29e68ac8e00fe26ded58094382c8c197c828c14ee8455a4b3831503ef93"
+      },
+      {
+        "_path": "include/wayland-protocols/pointer-warp-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "5e3de0531c36332fc862c6ba7d8723589f8d113d37a4856a27cf3d82a16ebf35",
+        "size_in_bytes": 202,
+        "sha256_in_prefix": "5e3de0531c36332fc862c6ba7d8723589f8d113d37a4856a27cf3d82a16ebf35"
+      },
+      {
+        "_path": "include/wayland-protocols/presentation-time-enum.h",
+        "path_type": "hardlink",
+        "sha256": "d60932bf03f3408492e4160de81bcf547f429c2694e883ef7404253ef49235d2",
+        "size_in_bytes": 2687,
+        "sha256_in_prefix": "d60932bf03f3408492e4160de81bcf547f429c2694e883ef7404253ef49235d2"
+      },
+      {
+        "_path": "include/wayland-protocols/primary-selection-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "3c1ca736a09e64902e70b584b1d1261df09dff5b751d2a7e9236fc801263d5ae",
+        "size_in_bytes": 236,
+        "sha256_in_prefix": "3c1ca736a09e64902e70b584b1d1261df09dff5b751d2a7e9236fc801263d5ae"
+      },
+      {
+        "_path": "include/wayland-protocols/relative-pointer-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "90bf0325e099429d41cbd98e03ac17a85e096232c6e3f9b5a356db0dce5bc158",
+        "size_in_bytes": 228,
+        "sha256_in_prefix": "90bf0325e099429d41cbd98e03ac17a85e096232c6e3f9b5a356db0dce5bc158"
+      },
+      {
+        "_path": "include/wayland-protocols/security-context-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "a14a7ec24469cfaa08f457f42411c0411006f60172c4024db89f27bc840cede9",
+        "size_in_bytes": 1076,
+        "sha256_in_prefix": "a14a7ec24469cfaa08f457f42411c0411006f60172c4024db89f27bc840cede9"
+      },
+      {
+        "_path": "include/wayland-protocols/single-pixel-buffer-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "679d8ad23097f536c39bc895e76ed140f4eaae26b33a9237364e188d0e516099",
+        "size_in_bytes": 216,
+        "sha256_in_prefix": "679d8ad23097f536c39bc895e76ed140f4eaae26b33a9237364e188d0e516099"
+      },
+      {
+        "_path": "include/wayland-protocols/tablet-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "00c02da47ee3e6bf882c8874eff2cd3f98f29ac13acad01e29534a07744c1095",
+        "size_in_bytes": 2807,
+        "sha256_in_prefix": "00c02da47ee3e6bf882c8874eff2cd3f98f29ac13acad01e29534a07744c1095"
+      },
+      {
+        "_path": "include/wayland-protocols/tablet-unstable-v2-enum.h",
+        "path_type": "hardlink",
+        "sha256": "363e6136870da4a97c71c6f882edc9b218e0b845afeb8d57e319b35304ae94a0",
+        "size_in_bytes": 4441,
+        "sha256_in_prefix": "363e6136870da4a97c71c6f882edc9b218e0b845afeb8d57e319b35304ae94a0"
+      },
+      {
+        "_path": "include/wayland-protocols/tablet-v2-enum.h",
+        "path_type": "hardlink",
+        "sha256": "f564aac6c78ab8e225686f19428a2b2cfd8386a94031dd8b98994a8f933e9e61",
+        "size_in_bytes": 4956,
+        "sha256_in_prefix": "f564aac6c78ab8e225686f19428a2b2cfd8386a94031dd8b98994a8f933e9e61"
+      },
+      {
+        "_path": "include/wayland-protocols/tearing-control-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "84c9ef24cbab58b320d123b5b79518c7536ffc53b7acfbb4de0dde57579be6e6",
+        "size_in_bytes": 1452,
+        "sha256_in_prefix": "84c9ef24cbab58b320d123b5b79518c7536ffc53b7acfbb4de0dde57579be6e6"
+      },
+      {
+        "_path": "include/wayland-protocols/text-input-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "6469ca2edae368fb51e8b6c98105507397d53de139e42e588f78885310536020",
+        "size_in_bytes": 4550,
+        "sha256_in_prefix": "6469ca2edae368fb51e8b6c98105507397d53de139e42e588f78885310536020"
+      },
+      {
+        "_path": "include/wayland-protocols/text-input-unstable-v3-enum.h",
+        "path_type": "hardlink",
+        "sha256": "567cfe7d51797b074cf0ba484f19181dfa5177021a2890fdb7b97e4fcfced658",
+        "size_in_bytes": 3866,
+        "sha256_in_prefix": "567cfe7d51797b074cf0ba484f19181dfa5177021a2890fdb7b97e4fcfced658"
+      },
+      {
+        "_path": "include/wayland-protocols/viewporter-enum.h",
+        "path_type": "hardlink",
+        "sha256": "8706cce97b12e74e30b64125391ed577af19c65a788b66dbf080a7dbf80a541e",
+        "size_in_bytes": 916,
+        "sha256_in_prefix": "8706cce97b12e74e30b64125391ed577af19c65a788b66dbf080a7dbf80a541e"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-activation-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "275e4052ecc6cac8915a987f72579d37070a7c7e338e8b1298a9bc11ff00b540",
+        "size_in_bytes": 487,
+        "sha256_in_prefix": "275e4052ecc6cac8915a987f72579d37070a7c7e338e8b1298a9bc11ff00b540"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-decoration-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "12acfe67ec49637dbd9f1e9e00595e017f48775cdd007e66ec410260bf10b2cd",
+        "size_in_bytes": 1369,
+        "sha256_in_prefix": "12acfe67ec49637dbd9f1e9e00595e017f48775cdd007e66ec410260bf10b2cd"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-dialog-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "5289804b49c7cfcc9201f4a3c1727e87caa43b4935c4698e42bd0225c9525878",
+        "size_in_bytes": 473,
+        "sha256_in_prefix": "5289804b49c7cfcc9201f4a3c1727e87caa43b4935c4698e42bd0225c9525878"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-foreign-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "3e918c3edf19cad6d7c4aaa5d10c8114d8c74a18310e5554a1278e8436962803",
+        "size_in_bytes": 218,
+        "sha256_in_prefix": "3e918c3edf19cad6d7c4aaa5d10c8114d8c74a18310e5554a1278e8436962803"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-foreign-unstable-v2-enum.h",
+        "path_type": "hardlink",
+        "sha256": "1747ca1e28d04901721a8c92064592cce3008529351a4ccf0ec273b0c9e975d6",
+        "size_in_bytes": 976,
+        "sha256_in_prefix": "1747ca1e28d04901721a8c92064592cce3008529351a4ccf0ec273b0c9e975d6"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-output-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "67041c618ff3b250484fd6f7dba9d057021e5c2d107bdd4a1e2ac4a600d2ad5c",
+        "size_in_bytes": 216,
+        "sha256_in_prefix": "67041c618ff3b250484fd6f7dba9d057021e5c2d107bdd4a1e2ac4a600d2ad5c"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-shell-enum.h",
+        "path_type": "hardlink",
+        "sha256": "cad656cd74354aa8c0c7ed3ca3f5c9ebb20547dfac168c67da066dc03527a46f",
+        "size_in_bytes": 14687,
+        "sha256_in_prefix": "cad656cd74354aa8c0c7ed3ca3f5c9ebb20547dfac168c67da066dc03527a46f"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-shell-unstable-v5-enum.h",
+        "path_type": "hardlink",
+        "sha256": "079d1acb5517af601db15cb81481e4a983eb8823b3839b7297822aba057a2ab1",
+        "size_in_bytes": 3976,
+        "sha256_in_prefix": "079d1acb5517af601db15cb81481e4a983eb8823b3839b7297822aba057a2ab1"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-shell-unstable-v6-enum.h",
+        "path_type": "hardlink",
+        "sha256": "612c725ca6675ee6cedbfae54b9476204210cf3a5c56dcd098726f423118c8f7",
+        "size_in_bytes": 9383,
+        "sha256_in_prefix": "612c725ca6675ee6cedbfae54b9476204210cf3a5c56dcd098726f423118c8f7"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-system-bell-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "6c3ff6b2ac64561a9674a69532035a4c53e8bbf07975d82c2b8f96c5891b2880",
+        "size_in_bytes": 208,
+        "sha256_in_prefix": "6c3ff6b2ac64561a9674a69532035a4c53e8bbf07975d82c2b8f96c5891b2880"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-toplevel-drag-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "6cb017eaf2d8056341a7708ae4e208ed21d040e84fc6a2a19283014ea815f08a",
+        "size_in_bytes": 859,
+        "sha256_in_prefix": "6cb017eaf2d8056341a7708ae4e208ed21d040e84fc6a2a19283014ea815f08a"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-toplevel-icon-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "c9572077c96e26c0ad7615d8d9e7b0eb0e535bbbde0a8a24efde04115c2dfd42",
+        "size_in_bytes": 738,
+        "sha256_in_prefix": "c9572077c96e26c0ad7615d8d9e7b0eb0e535bbbde0a8a24efde04115c2dfd42"
+      },
+      {
+        "_path": "include/wayland-protocols/xdg-toplevel-tag-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "4b989d1e5f33433328661a2a52245fa9666d6a43c24e7b780212ffdd0a0f8506",
+        "size_in_bytes": 210,
+        "sha256_in_prefix": "4b989d1e5f33433328661a2a52245fa9666d6a43c24e7b780212ffdd0a0f8506"
+      },
+      {
+        "_path": "include/wayland-protocols/xwayland-keyboard-grab-unstable-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "7b6a150999f45d41cbc26d10177b4955cbeba4b7465b3750439602b9f0561894",
+        "size_in_bytes": 240,
+        "sha256_in_prefix": "7b6a150999f45d41cbc26d10177b4955cbeba4b7465b3750439602b9f0561894"
+      },
+      {
+        "_path": "include/wayland-protocols/xwayland-shell-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "99f36880d6a717cff43c849f0a59b4fa4ef41d4e8e363ad31604c50e7b5d8cb7",
+        "size_in_bytes": 804,
+        "sha256_in_prefix": "99f36880d6a717cff43c849f0a59b4fa4ef41d4e8e363ad31604c50e7b5d8cb7"
+      },
+      {
+        "_path": "include/wayland-protocols/xx-input-method-v2-enum.h",
+        "path_type": "hardlink",
+        "sha256": "fa77f8bd3d3c5e274bb013cd43f2ebaedc6c6f9fb0b8624497fd9bbe7375b4f2",
+        "size_in_bytes": 6781,
+        "sha256_in_prefix": "fa77f8bd3d3c5e274bb013cd43f2ebaedc6c6f9fb0b8624497fd9bbe7375b4f2"
+      },
+      {
+        "_path": "include/wayland-protocols/xx-session-management-v1-enum.h",
+        "path_type": "hardlink",
+        "sha256": "6ea2c7ca7f021ad8148dd67e09f8e217859f8f2190d34c004a4fc63da09bd051",
+        "size_in_bytes": 2081,
+        "sha256_in_prefix": "6ea2c7ca7f021ad8148dd67e09f8e217859f8f2190d34c004a4fc63da09bd051"
+      },
+      {
+        "_path": "include/wayland-protocols/xx-text-input-v3-enum.h",
+        "path_type": "hardlink",
+        "sha256": "581ab808c959c7c846fa3e629eb44cc70f289dca7bdea5f103006d5820b4cd7f",
+        "size_in_bytes": 3830,
+        "sha256_in_prefix": "581ab808c959c7c846fa3e629eb44cc70f289dca7bdea5f103006d5820b4cd7f"
+      },
+      {
+        "_path": "share/pkgconfig/wayland-protocols.pc",
+        "prefix_placeholder": "/home/conda/feedstock_root/build_artifacts/wayland-protocols_1765821822267/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "d2e6522db883063ce394600d0c4275b7f27667916b85f2921a9ce40befcbbf4e",
+        "size_in_bytes": 455,
+        "sha256_in_prefix": "19028abee3ac7b7c6024217b0fc717ee531c88710b981e4e5cce7b5e718993fc"
+      },
+      {
+        "_path": "share/wayland-protocols/stable/linux-dmabuf/linux-dmabuf-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "ef39de11196083a41e865737f71e89a9ce3d61b94d2dbbed9b156cd89d6bb97f",
+        "size_in_bytes": 28562,
+        "sha256_in_prefix": "ef39de11196083a41e865737f71e89a9ce3d61b94d2dbbed9b156cd89d6bb97f"
+      },
+      {
+        "_path": "share/wayland-protocols/stable/presentation-time/presentation-time.xml",
+        "path_type": "hardlink",
+        "sha256": "dffac93bcb2bb1d8c385e72b8a8c2c0d4d79a336866322f3ba886dce2b27b1e2",
+        "size_in_bytes": 12890,
+        "sha256_in_prefix": "dffac93bcb2bb1d8c385e72b8a8c2c0d4d79a336866322f3ba886dce2b27b1e2"
+      },
+      {
+        "_path": "share/wayland-protocols/stable/tablet/tablet-v2.xml",
+        "path_type": "hardlink",
+        "sha256": "3c2b4f39648bc1ce91b2b7767d79e674aaa4368001d16163cb1654ce02346423",
+        "size_in_bytes": 56785,
+        "sha256_in_prefix": "3c2b4f39648bc1ce91b2b7767d79e674aaa4368001d16163cb1654ce02346423"
+      },
+      {
+        "_path": "share/wayland-protocols/stable/viewporter/viewporter.xml",
+        "path_type": "hardlink",
+        "sha256": "dcb12279a03746301fe490aaed4b38a403485a925abfce2ccfceb644e104fe71",
+        "size_in_bytes": 8133,
+        "sha256_in_prefix": "dcb12279a03746301fe490aaed4b38a403485a925abfce2ccfceb644e104fe71"
+      },
+      {
+        "_path": "share/wayland-protocols/stable/xdg-shell/xdg-shell.xml",
+        "path_type": "hardlink",
+        "sha256": "5084e76386f6c3959bee957a784c57de204be0de3f57533ce07b4be0617b171a",
+        "size_in_bytes": 62861,
+        "sha256_in_prefix": "5084e76386f6c3959bee957a784c57de204be0de3f57533ce07b4be0617b171a"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/alpha-modifier/alpha-modifier-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "f0b4a43b9e48783fafdb46319fa72b34a41afd932f8613d7cadaf7203f2ffa35",
+        "size_in_bytes": 4703,
+        "sha256_in_prefix": "f0b4a43b9e48783fafdb46319fa72b34a41afd932f8613d7cadaf7203f2ffa35"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/color-management/color-management-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "853f4d31ad95fd062fde22d91ab96ea445e5c48518ffb634f3f445e695654e58",
+        "size_in_bytes": 78427,
+        "sha256_in_prefix": "853f4d31ad95fd062fde22d91ab96ea445e5c48518ffb634f3f445e695654e58"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/color-representation/color-representation-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "b824688e0e5c1d01e12afe1d3f82503092ec7599affcd6471fda6d296d4f7e3b",
+        "size_in_bytes": 18285,
+        "sha256_in_prefix": "b824688e0e5c1d01e12afe1d3f82503092ec7599affcd6471fda6d296d4f7e3b"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/commit-timing/commit-timing-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "ff3fcf31d13d44bad756a50fda663a43008bacbbd2bf8cba3a1bf5ffe7f54172",
+        "size_in_bytes": 5528,
+        "sha256_in_prefix": "ff3fcf31d13d44bad756a50fda663a43008bacbbd2bf8cba3a1bf5ffe7f54172"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/content-type/content-type-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "203d17a26baa2ab4a8c2c9cb737c953fa3263c73a0a8aa6e552a41b3eac2196d",
+        "size_in_bytes": 5734,
+        "sha256_in_prefix": "203d17a26baa2ab4a8c2c9cb737c953fa3263c73a0a8aa6e552a41b3eac2196d"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/cursor-shape/cursor-shape-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "bb57d91e53a79dadab7c612dab87c233393cee73673feefa7442cfbfdd9aed2f",
+        "size_in_bytes": 9142,
+        "sha256_in_prefix": "bb57d91e53a79dadab7c612dab87c233393cee73673feefa7442cfbfdd9aed2f"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/drm-lease/drm-lease-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "18f325e92285473eca0567ea1038abb16849b8638b36e458ff551f3ca68ef80c",
+        "size_in_bytes": 15776,
+        "sha256_in_prefix": "18f325e92285473eca0567ea1038abb16849b8638b36e458ff551f3ca68ef80c"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/ext-background-effect/ext-background-effect-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "e463b7863c97d7be05489b52b15cd0b3a5d8290b51340f62023b47d03b4217e3",
+        "size_in_bytes": 5590,
+        "sha256_in_prefix": "e463b7863c97d7be05489b52b15cd0b3a5d8290b51340f62023b47d03b4217e3"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/ext-data-control/ext-data-control-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "293deba5dfdb974fbcf8dcf891a30a51a36a8bba0047dc6bdf6a03194089b7fb",
+        "size_in_bytes": 12029,
+        "sha256_in_prefix": "293deba5dfdb974fbcf8dcf891a30a51a36a8bba0047dc6bdf6a03194089b7fb"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/ext-foreign-toplevel-list/ext-foreign-toplevel-list-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "402d97291a4041e377d9cc3930af7507bd9752edfc19810c2b4c8cf34aac3a3d",
+        "size_in_bytes": 10022,
+        "sha256_in_prefix": "402d97291a4041e377d9cc3930af7507bd9752edfc19810c2b4c8cf34aac3a3d"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/ext-idle-notify/ext-idle-notify-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "e56a9c22684e6b46655f7221b798328e304c1efc8f63f01241a1cf8c070f4c30",
+        "size_in_bytes": 5881,
+        "sha256_in_prefix": "e56a9c22684e6b46655f7221b798328e304c1efc8f63f01241a1cf8c070f4c30"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/ext-image-capture-source/ext-image-capture-source-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "eaa9e6c3b9c254762c2d8cbb691192bea777e221f18fbf0ba78c0feb02d54e77",
+        "size_in_bytes": 5021,
+        "sha256_in_prefix": "eaa9e6c3b9c254762c2d8cbb691192bea777e221f18fbf0ba78c0feb02d54e77"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/ext-image-copy-capture/ext-image-copy-capture-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "41a446653f788fabb404cab3168c0bd667c1ff4b54f1f0bb1e18810a1f47d73f",
+        "size_in_bytes": 19006,
+        "sha256_in_prefix": "41a446653f788fabb404cab3168c0bd667c1ff4b54f1f0bb1e18810a1f47d73f"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/ext-session-lock/ext-session-lock-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "a05df7d95c5e523e457037b3a149484e8064828cda66971f3c7caeb87d597a81",
+        "size_in_bytes": 16072,
+        "sha256_in_prefix": "a05df7d95c5e523e457037b3a149484e8064828cda66971f3c7caeb87d597a81"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/ext-transient-seat/ext-transient-seat-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "d7d836047218030558bbd4e706e6a9b7e91338c4b2b637215be6a5d26da58d81",
+        "size_in_bytes": 4672,
+        "sha256_in_prefix": "d7d836047218030558bbd4e706e6a9b7e91338c4b2b637215be6a5d26da58d81"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/ext-workspace/ext-workspace-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "2437063d2011a06419380ab97acb84fe424a9747f004205b298fd407ace1a6dd",
+        "size_in_bytes": 19575,
+        "sha256_in_prefix": "2437063d2011a06419380ab97acb84fe424a9747f004205b298fd407ace1a6dd"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/fifo/fifo-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "0b6c31dfe6bca19b712745c9de7a4a398558cfa1087b1938e96fd3b10ffc1069",
+        "size_in_bytes": 6268,
+        "sha256_in_prefix": "0b6c31dfe6bca19b712745c9de7a4a398558cfa1087b1938e96fd3b10ffc1069"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/fractional-scale/fractional-scale-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "5941de5d28f427ecdadddc8623a6f6af0a30b0ab4726847236ba7a7652b81316",
+        "size_in_bytes": 4636,
+        "sha256_in_prefix": "5941de5d28f427ecdadddc8623a6f6af0a30b0ab4726847236ba7a7652b81316"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/linux-drm-syncobj/linux-drm-syncobj-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "5ede41a56eced6aa635caa7ab2996066bff9fd211620dbf9f73aafab740bec71",
+        "size_in_bytes": 12655,
+        "sha256_in_prefix": "5ede41a56eced6aa635caa7ab2996066bff9fd211620dbf9f73aafab740bec71"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/pointer-warp/pointer-warp-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "1389e89c68c6f6d231fd2dcda57fa9c75c5230d0ac1deffa8d80a7648e197e66",
+        "size_in_bytes": 3519,
+        "sha256_in_prefix": "1389e89c68c6f6d231fd2dcda57fa9c75c5230d0ac1deffa8d80a7648e197e66"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/security-context/security-context-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "f4f8ba15ebd2df62db611b1de32e992f660a4aeeea83250cb88fa468da42ffcb",
+        "size_in_bytes": 8093,
+        "sha256_in_prefix": "f4f8ba15ebd2df62db611b1de32e992f660a4aeeea83250cb88fa468da42ffcb"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/single-pixel-buffer/single-pixel-buffer-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "4c2cc1355b06a2d2fe68ccb1cf4b72cca51e1ba21c5d3e0c404f577f40d1301e",
+        "size_in_bytes": 3492,
+        "sha256_in_prefix": "4c2cc1355b06a2d2fe68ccb1cf4b72cca51e1ba21c5d3e0c404f577f40d1301e"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/tearing-control/tearing-control-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "846895b4a90ba1ddd75673cefc596480beef318f1694ec7dbca0fec54bb27043",
+        "size_in_bytes": 5655,
+        "sha256_in_prefix": "846895b4a90ba1ddd75673cefc596480beef318f1694ec7dbca0fec54bb27043"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/xdg-activation/xdg-activation-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "d8418be2d5738d50aff788bef1c7574f33f26659aa045447ff2ef9b78c58fe01",
+        "size_in_bytes": 9016,
+        "sha256_in_prefix": "d8418be2d5738d50aff788bef1c7574f33f26659aa045447ff2ef9b78c58fe01"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/xdg-dialog/xdg-dialog-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "2822956bdf13d51848ff4b5e29c509028c1204c6e06262ee926b001f43a42dbb",
+        "size_in_bytes": 4832,
+        "sha256_in_prefix": "2822956bdf13d51848ff4b5e29c509028c1204c6e06262ee926b001f43a42dbb"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/xdg-system-bell/xdg-system-bell-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "863c5efcb1a19961c019d23b9875ab84a158da802f5622f5ecc30522c6019330",
+        "size_in_bytes": 2698,
+        "sha256_in_prefix": "863c5efcb1a19961c019d23b9875ab84a158da802f5622f5ecc30522c6019330"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/xdg-toplevel-drag/xdg-toplevel-drag-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "687d7a1db0ced0e2794dc2d5be1a80b1dc71c46a055aedd882838586345ee1dc",
+        "size_in_bytes": 6884,
+        "sha256_in_prefix": "687d7a1db0ced0e2794dc2d5be1a80b1dc71c46a055aedd882838586345ee1dc"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/xdg-toplevel-icon/xdg-toplevel-icon-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "791dbfed89280c1b8031689955a03e9b2da55601be3c5854a6198e38cea4978f",
+        "size_in_bytes": 9567,
+        "sha256_in_prefix": "791dbfed89280c1b8031689955a03e9b2da55601be3c5854a6198e38cea4978f"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/xdg-toplevel-tag/xdg-toplevel-tag-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "bde3615b434a237388c5592028345eef185ab1e7ade9023dd2413a4b2c56ab9f",
+        "size_in_bytes": 4135,
+        "sha256_in_prefix": "bde3615b434a237388c5592028345eef185ab1e7ade9023dd2413a4b2c56ab9f"
+      },
+      {
+        "_path": "share/wayland-protocols/staging/xwayland-shell/xwayland-shell-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "a6589c3205d1f424cbd2708c1507daf143db2d355dcd931f6f79986c0dc205b6",
+        "size_in_bytes": 7561,
+        "sha256_in_prefix": "a6589c3205d1f424cbd2708c1507daf143db2d355dcd931f6f79986c0dc205b6"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/fullscreen-shell/fullscreen-shell-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "fcc50bf0b48610d55bbe096a53da433e8557ea36a31feba2d77bf0cb9181bb52",
+        "size_in_bytes": 12272,
+        "sha256_in_prefix": "fcc50bf0b48610d55bbe096a53da433e8557ea36a31feba2d77bf0cb9181bb52"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/idle-inhibit/idle-inhibit-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "c2ac9f002c6669ca6c02eb9b587b8e9108e3ce6deab4a2de58b576f4f864ca38",
+        "size_in_bytes": 4017,
+        "sha256_in_prefix": "c2ac9f002c6669ca6c02eb9b587b8e9108e3ce6deab4a2de58b576f4f864ca38"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/input-method/input-method-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "e04464e22eee9ac67e21c3316c8bb47293656902c2f26b91ebdd8b40eeba03a0",
+        "size_in_bytes": 12625,
+        "sha256_in_prefix": "e04464e22eee9ac67e21c3316c8bb47293656902c2f26b91ebdd8b40eeba03a0"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/input-timestamps/input-timestamps-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "92d9911f070407d470458f59ffdee5406ce3b6368270a93e6ecd9f4f71368bb0",
+        "size_in_bytes": 7129,
+        "sha256_in_prefix": "92d9911f070407d470458f59ffdee5406ce3b6368270a93e6ecd9f4f71368bb0"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/keyboard-shortcuts-inhibit/keyboard-shortcuts-inhibit-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "9117d9e8ec02e9a3c3c55803b41e1227e76986f555f7c12eeb29f796fa63e69b",
+        "size_in_bytes": 6645,
+        "sha256_in_prefix": "9117d9e8ec02e9a3c3c55803b41e1227e76986f555f7c12eeb29f796fa63e69b"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/linux-dmabuf/linux-dmabuf-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "0681c01199393662229b0d9f71a4bd502350ea8f782a7049fa30e392b50fb2c8",
+        "size_in_bytes": 28768,
+        "sha256_in_prefix": "0681c01199393662229b0d9f71a4bd502350ea8f782a7049fa30e392b50fb2c8"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/linux-explicit-synchronization/linux-explicit-synchronization-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "4d83eed81e2911ec7731137d4209f685faeab76c15a994d8a46963a83fce02ea",
+        "size_in_bytes": 11964,
+        "sha256_in_prefix": "4d83eed81e2911ec7731137d4209f685faeab76c15a994d8a46963a83fce02ea"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/pointer-constraints/pointer-constraints-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "f980fac900ba1dcfbbe97f588fc17b893926bd2b57624563653a1bfe4d035948",
+        "size_in_bytes": 15115,
+        "sha256_in_prefix": "f980fac900ba1dcfbbe97f588fc17b893926bd2b57624563653a1bfe4d035948"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/pointer-gestures/pointer-gestures-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "5cf5adedae4397b8aebf4d41c8c626112daf87aa689e86316b756e095ecda109",
+        "size_in_bytes": 11345,
+        "sha256_in_prefix": "5cf5adedae4397b8aebf4d41c8c626112daf87aa689e86316b756e095ecda109"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/primary-selection/primary-selection-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "d568482ba84df6e531698b1f531810860995ca24d69495427fe43aee6017f52c",
+        "size_in_bytes": 10469,
+        "sha256_in_prefix": "d568482ba84df6e531698b1f531810860995ca24d69495427fe43aee6017f52c"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/relative-pointer/relative-pointer-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "ab4930dd3084f732b6fdd12ee6dbd0a112a758ed8a57b170366391dbeb1a22ff",
+        "size_in_bytes": 6584,
+        "sha256_in_prefix": "ab4930dd3084f732b6fdd12ee6dbd0a112a758ed8a57b170366391dbeb1a22ff"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/tablet/tablet-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "2816521e2716a98faa6f4f026527ec0912f8876136d58527ec3356553471fc6d",
+        "size_in_bytes": 28788,
+        "sha256_in_prefix": "2816521e2716a98faa6f4f026527ec0912f8876136d58527ec3356553471fc6d"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/tablet/tablet-unstable-v2.xml",
+        "path_type": "hardlink",
+        "sha256": "db291b574adb2d42d27f3d01a77723bb3350a7a32e6d33de16513521b42294a9",
+        "size_in_bytes": 51690,
+        "sha256_in_prefix": "db291b574adb2d42d27f3d01a77723bb3350a7a32e6d33de16513521b42294a9"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/text-input/text-input-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "a3671b8e50ebe04f4d114c7b982763ae2964e44be163fb3e9eb30efca8a111b1",
+        "size_in_bytes": 16320,
+        "sha256_in_prefix": "a3671b8e50ebe04f4d114c7b982763ae2964e44be163fb3e9eb30efca8a111b1"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/text-input/text-input-unstable-v3.xml",
+        "path_type": "hardlink",
+        "sha256": "2d08f2cddb463e169c23f1c34769de12ae255540e51ee8f515b54667d60b90ba",
+        "size_in_bytes": 21422,
+        "sha256_in_prefix": "2d08f2cddb463e169c23f1c34769de12ae255540e51ee8f515b54667d60b90ba"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/xdg-decoration/xdg-decoration-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "73101094eedd2295ac48972a2562d6f99881fee68f3d4d403675837434ab7c70",
+        "size_in_bytes": 7283,
+        "sha256_in_prefix": "73101094eedd2295ac48972a2562d6f99881fee68f3d4d403675837434ab7c70"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/xdg-foreign/xdg-foreign-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "bf5ea82077193a03b511e04f483a2a1bcf7f91e3e93bc550be4a69a74c0ad571",
+        "size_in_bytes": 8382,
+        "sha256_in_prefix": "bf5ea82077193a03b511e04f483a2a1bcf7f91e3e93bc550be4a69a74c0ad571"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/xdg-foreign/xdg-foreign-unstable-v2.xml",
+        "path_type": "hardlink",
+        "sha256": "625d83fbb068f48e69e739eafde507f10cdfe7480146f3ac10af9a2ddf551c80",
+        "size_in_bytes": 9206,
+        "sha256_in_prefix": "625d83fbb068f48e69e739eafde507f10cdfe7480146f3ac10af9a2ddf551c80"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/xdg-output/xdg-output-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "363d547c3eefe8959160cac903ff90b311d4b183005557d73640d9df2cfd7f79",
+        "size_in_bytes": 9693,
+        "sha256_in_prefix": "363d547c3eefe8959160cac903ff90b311d4b183005557d73640d9df2cfd7f79"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/xdg-shell/xdg-shell-unstable-v5.xml",
+        "path_type": "hardlink",
+        "sha256": "d771caedd1cd4eb965f05242005f87c7eccbd5eac2ddf8f1ee879bd4b45fb546",
+        "size_in_bytes": 27720,
+        "sha256_in_prefix": "d771caedd1cd4eb965f05242005f87c7eccbd5eac2ddf8f1ee879bd4b45fb546"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/xdg-shell/xdg-shell-unstable-v6.xml",
+        "path_type": "hardlink",
+        "sha256": "2299fcb1ce5b337d82247e7d988cf9da150af346f2fc65e9778d4950916981d1",
+        "size_in_bytes": 46309,
+        "sha256_in_prefix": "2299fcb1ce5b337d82247e7d988cf9da150af346f2fc65e9778d4950916981d1"
+      },
+      {
+        "_path": "share/wayland-protocols/unstable/xwayland-keyboard-grab/xwayland-keyboard-grab-unstable-v1.xml",
+        "path_type": "hardlink",
+        "sha256": "fcc1e24ec465c209de576f75bf87438b8339e4da42051a3f26b48916292c7c6f",
+        "size_in_bytes": 5601,
+        "sha256_in_prefix": "fcc1e24ec465c209de576f75bf87438b8339e4da42051a3f26b48916292c7c6f"
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/wayland-protocols-1.47-hd8ed1ab_0",
+    "type": 1
+  }
+}

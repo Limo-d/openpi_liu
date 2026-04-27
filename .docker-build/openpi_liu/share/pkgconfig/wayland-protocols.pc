@@ -1,0 +1,8 @@
+prefix=/new_world/cockatiel/miniconda3/envs/openpi_liu
+includedir=${prefix}/include
+datarootdir=${prefix}/share
+pkgdatadir=${pc_sysrootdir}${datarootdir}/wayland-protocols
+
+Name: Wayland Protocols
+Description: Wayland protocol files
+Version: 1.47

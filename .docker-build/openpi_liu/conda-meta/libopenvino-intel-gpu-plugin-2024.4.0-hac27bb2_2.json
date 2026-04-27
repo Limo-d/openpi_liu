@@ -1,0 +1,55 @@
+{
+  "name": "libopenvino-intel-gpu-plugin",
+  "version": "2024.4.0",
+  "build": "hac27bb2_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/linux-64",
+  "subdir": "linux-64",
+  "fn": "libopenvino-intel-gpu-plugin-2024.4.0-hac27bb2_2.conda",
+  "md5": "9e9814b40d8fdfd8485451e3fa2f1719",
+  "url": "https://conda.anaconda.org/conda-forge/linux-64/libopenvino-intel-gpu-plugin-2024.4.0-hac27bb2_2.conda",
+  "sha256": "508d0e36febebfb66628d8cb0312b4133c212eac1e8d891fc8977e0d85b23741",
+  "depends": [
+    "__glibc >=2.17,<3.0.a0",
+    "libgcc >=13",
+    "libopenvino 2024.4.0 hac27bb2_2",
+    "libstdcxx >=13",
+    "ocl-icd >=2.3.2,<3.0a0",
+    "pugixml >=1.14,<1.15.0a0",
+    "tbb >=2021.13.0"
+  ],
+  "constrains": [],
+  "license": "",
+  "timestamp": 1729594772000,
+  "size": 8885078,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-intel-gpu-plugin-2024.4.0-hac27bb2_2.conda",
+  "extracted_package_dir": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-intel-gpu-plugin-2024.4.0-hac27bb2_2",
+  "files": [
+    "lib/openvino-2024.4.0/cache.json",
+    "lib/openvino-2024.4.0/libopenvino_intel_gpu_plugin.so"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/openvino-2024.4.0/cache.json",
+        "path_type": "hardlink",
+        "sha256": "0b2ad2a99516a3411ce3fef274e8ae2880b41a6f00c9bac6768cd4a94b87c41c",
+        "size_in_bytes": 8840377,
+        "sha256_in_prefix": "0b2ad2a99516a3411ce3fef274e8ae2880b41a6f00c9bac6768cd4a94b87c41c"
+      },
+      {
+        "_path": "lib/openvino-2024.4.0/libopenvino_intel_gpu_plugin.so",
+        "path_type": "hardlink",
+        "sha256": "a4638c3fe3b1bdf6185c676fbe717c0c4730abd91d0cd52ed5ccd682319b9fb1",
+        "size_in_bytes": 30593344,
+        "sha256_in_prefix": "a4638c3fe3b1bdf6185c676fbe717c0c4730abd91d0cd52ed5ccd682319b9fb1"
+      }
+    ]
+  },
+  "link": {
+    "source": "/new_world/cockatiel/miniconda3/pkgs/libopenvino-intel-gpu-plugin-2024.4.0-hac27bb2_2",
+    "type": 1
+  }
+}
